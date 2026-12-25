@@ -1,0 +1,13 @@
+# How many days of stock to hold per group. Fresh goods turn over fast, dry goods can wait.
+# priority decides who gets money first when the budget is short (1 = first).
+[groups]
+"Meat & frozen" = { min_days = 1.5, max_days = 3, priority = 1 }
+"Vegetables" = { min_days = 1.5, max_days = 2.5, priority = 1 }
+"Dry goods" = { min_days = 2, max_days = 5, priority = 2 }
+"Drinks" = { min_days = 2, max_days = 6, priority = 3 }
+"Packaging" = { min_days = 2, max_days = 7, priority = 2 }
+
+# Rupiah per day. Whatever is not spent carries over to the next day.
+[daily_budget]
+"Resto Melati" = 1_450_000
+"Kios Dahlia" = 720_000

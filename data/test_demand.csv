@@ -1,0 +1,1921 @@
+date,outlet,item,qty
+2025-04-29,Kios Dahlia,Chicken thigh,3.66
+2025-04-29,Kios Dahlia,Chili,0.41
+2025-04-29,Kios Dahlia,Cooking oil,2.21
+2025-04-29,Kios Dahlia,Flour,1.28
+2025-04-29,Kios Dahlia,Fresh noodles,12
+2025-04-29,Kios Dahlia,Garlic,0.48
+2025-04-29,Kios Dahlia,Lettuce,0.47
+2025-04-29,Kios Dahlia,Lunch box,57
+2025-04-29,Kios Dahlia,Meatballs,80
+2025-04-29,Kios Dahlia,Plastic cup,27
+2025-04-29,Kios Dahlia,Rice,7.86
+2025-04-29,Kios Dahlia,Soy sauce,0.64
+2025-04-29,Kios Dahlia,Sugar,1.47
+2025-04-29,Kios Dahlia,Tea leaves,2
+2025-04-29,Kios Dahlia,Tomato,0.77
+2025-04-29,Resto Melati,Beef slices,2.14
+2025-04-29,Resto Melati,Chicken thigh,5.63
+2025-04-29,Resto Melati,Chili,0.55
+2025-04-29,Resto Melati,Coffee beans,0.35
+2025-04-29,Resto Melati,Cooking oil,2.38
+2025-04-29,Resto Melati,Flour,1.56
+2025-04-29,Resto Melati,Fresh noodles,20
+2025-04-29,Resto Melati,Garlic,0.7
+2025-04-29,Resto Melati,Lettuce,1.23
+2025-04-29,Resto Melati,Lunch box,37
+2025-04-29,Resto Melati,Milk,4.13
+2025-04-29,Resto Melati,Plastic cup,24
+2025-04-29,Resto Melati,Rice,11.59
+2025-04-29,Resto Melati,Soy sauce,0.52
+2025-04-29,Resto Melati,Sugar,1.58
+2025-04-29,Resto Melati,Tea leaves,1
+2025-04-29,Resto Melati,Tomato,1.73
+2025-04-30,Kios Dahlia,Chicken thigh,5.02
+2025-04-30,Kios Dahlia,Chili,0.72
+2025-04-30,Kios Dahlia,Cooking oil,1.9
+2025-04-30,Kios Dahlia,Flour,1.15
+2025-04-30,Kios Dahlia,Fresh noodles,17
+2025-04-30,Kios Dahlia,Garlic,0.27
+2025-04-30,Kios Dahlia,Lettuce,0.47
+2025-04-30,Kios Dahlia,Lunch box,44
+2025-04-30,Kios Dahlia,Meatballs,90
+2025-04-30,Kios Dahlia,Plastic cup,28
+2025-04-30,Kios Dahlia,Rice,11.13
+2025-04-30,Kios Dahlia,Soy sauce,0.58
+2025-04-30,Kios Dahlia,Sugar,1.05
+2025-04-30,Kios Dahlia,Tea leaves,2
+2025-04-30,Kios Dahlia,Tomato,1.03
+2025-04-30,Resto Melati,Beef slices,1.92
+2025-04-30,Resto Melati,Chicken thigh,8.95
+2025-04-30,Resto Melati,Chili,0.48
+2025-04-30,Resto Melati,Coffee beans,0.36
+2025-04-30,Resto Melati,Cooking oil,3.27
+2025-04-30,Resto Melati,Flour,1.97
+2025-04-30,Resto Melati,Fresh noodles,15
+2025-04-30,Resto Melati,Garlic,0.67
+2025-04-30,Resto Melati,Lettuce,1.29
+2025-04-30,Resto Melati,Lunch box,30
+2025-04-30,Resto Melati,Milk,3.96
+2025-04-30,Resto Melati,Plastic cup,30
+2025-04-30,Resto Melati,Rice,12.07
+2025-04-30,Resto Melati,Soy sauce,0.61
+2025-04-30,Resto Melati,Sugar,1.82
+2025-04-30,Resto Melati,Tea leaves,1
+2025-04-30,Resto Melati,Tomato,1.85
+2025-05-01,Kios Dahlia,Chicken thigh,4.57
+2025-05-01,Kios Dahlia,Chili,0.65
+2025-05-01,Kios Dahlia,Cooking oil,1.9
+2025-05-01,Kios Dahlia,Flour,1.26
+2025-05-01,Kios Dahlia,Fresh noodles,13
+2025-05-01,Kios Dahlia,Garlic,0.46
+2025-05-01,Kios Dahlia,Lettuce,0.46
+2025-05-01,Kios Dahlia,Lunch box,50
+2025-05-01,Kios Dahlia,Meatballs,108
+2025-05-01,Kios Dahlia,Plastic cup,32
+2025-05-01,Kios Dahlia,Rice,9.38
+2025-05-01,Kios Dahlia,Soy sauce,0.57
+2025-05-01,Kios Dahlia,Sugar,1.32
+2025-05-01,Kios Dahlia,Tea leaves,2
+2025-05-01,Kios Dahlia,Tomato,0.63
+2025-05-01,Resto Melati,Beef slices,2.26
+2025-05-01,Resto Melati,Chicken thigh,7.34
+2025-05-01,Resto Melati,Chili,0.51
+2025-05-01,Resto Melati,Coffee beans,0.48
+2025-05-01,Resto Melati,Cooking oil,2.79
+2025-05-01,Resto Melati,Flour,2.17
+2025-05-01,Resto Melati,Fresh noodles,20
+2025-05-01,Resto Melati,Garlic,0.62
+2025-05-01,Resto Melati,Lettuce,1.48
+2025-05-01,Resto Melati,Lunch box,30
+2025-05-01,Resto Melati,Milk,3.83
+2025-05-01,Resto Melati,Plastic cup,30
+2025-05-01,Resto Melati,Rice,13.02
+2025-05-01,Resto Melati,Soy sauce,0.75
+2025-05-01,Resto Melati,Sugar,2.04
+2025-05-01,Resto Melati,Tea leaves,2
+2025-05-01,Resto Melati,Tomato,1.34
+2025-05-02,Kios Dahlia,Chicken thigh,2.41
+2025-05-02,Kios Dahlia,Chili,0.47
+2025-05-02,Kios Dahlia,Cooking oil,3.13
+2025-05-02,Kios Dahlia,Flour,1.06
+2025-05-02,Kios Dahlia,Fresh noodles,11
+2025-05-02,Kios Dahlia,Garlic,0.45
+2025-05-02,Kios Dahlia,Lettuce,0.42
+2025-05-02,Kios Dahlia,Lunch box,50
+2025-05-02,Kios Dahlia,Meatballs,96
+2025-05-02,Kios Dahlia,Plastic cup,19
+2025-05-02,Kios Dahlia,Rice,9.98
+2025-05-02,Kios Dahlia,Soy sauce,0.42
+2025-05-02,Kios Dahlia,Sugar,1.41
+2025-05-02,Kios Dahlia,Tea leaves,1
+2025-05-02,Kios Dahlia,Tomato,0.7
+2025-05-02,Resto Melati,Beef slices,2.16
+2025-05-02,Resto Melati,Chicken thigh,8.53
+2025-05-02,Resto Melati,Chili,0.62
+2025-05-02,Resto Melati,Coffee beans,0.45
+2025-05-02,Resto Melati,Cooking oil,2.77
+2025-05-02,Resto Melati,Flour,2.14
+2025-05-02,Resto Melati,Fresh noodles,25
+2025-05-02,Resto Melati,Garlic,0.77
+2025-05-02,Resto Melati,Lettuce,1.05
+2025-05-02,Resto Melati,Lunch box,45
+2025-05-02,Resto Melati,Milk,4.32
+2025-05-02,Resto Melati,Plastic cup,28
+2025-05-02,Resto Melati,Rice,13.4
+2025-05-02,Resto Melati,Soy sauce,0.68
+2025-05-02,Resto Melati,Sugar,2.79
+2025-05-02,Resto Melati,Tea leaves,2
+2025-05-02,Resto Melati,Tomato,1.81
+2025-05-03,Kios Dahlia,Chicken thigh,3.42
+2025-05-03,Kios Dahlia,Chili,0.36
+2025-05-03,Kios Dahlia,Cooking oil,1.89
+2025-05-03,Kios Dahlia,Flour,1.0
+2025-05-03,Kios Dahlia,Fresh noodles,8
+2025-05-03,Kios Dahlia,Garlic,0.32
+2025-05-03,Kios Dahlia,Lettuce,0.31
+2025-05-03,Kios Dahlia,Lunch box,42
+2025-05-03,Kios Dahlia,Meatballs,57
+2025-05-03,Kios Dahlia,Plastic cup,17
+2025-05-03,Kios Dahlia,Rice,5.49
+2025-05-03,Kios Dahlia,Soy sauce,0.45
+2025-05-03,Kios Dahlia,Sugar,1.1
+2025-05-03,Kios Dahlia,Tea leaves,1
+2025-05-03,Kios Dahlia,Tomato,0.56
+2025-05-03,Resto Melati,Beef slices,2.52
+2025-05-03,Resto Melati,Chicken thigh,9.53
+2025-05-03,Resto Melati,Chili,0.62
+2025-05-03,Resto Melati,Coffee beans,0.57
+2025-05-03,Resto Melati,Cooking oil,4.35
+2025-05-03,Resto Melati,Flour,2.57
+2025-05-03,Resto Melati,Fresh noodles,28
+2025-05-03,Resto Melati,Garlic,0.97
+2025-05-03,Resto Melati,Lettuce,1.34
+2025-05-03,Resto Melati,Lunch box,45
+2025-05-03,Resto Melati,Milk,5.29
+2025-05-03,Resto Melati,Plastic cup,36
+2025-05-03,Resto Melati,Rice,15.15
+2025-05-03,Resto Melati,Soy sauce,0.8
+2025-05-03,Resto Melati,Sugar,2.62
+2025-05-03,Resto Melati,Tea leaves,2
+2025-05-03,Resto Melati,Tomato,2.73
+2025-05-04,Kios Dahlia,Chicken thigh,3.83
+2025-05-04,Kios Dahlia,Chili,0.48
+2025-05-04,Kios Dahlia,Cooking oil,2.03
+2025-05-04,Kios Dahlia,Flour,0.88
+2025-05-04,Kios Dahlia,Fresh noodles,13
+2025-05-04,Kios Dahlia,Garlic,0.34
+2025-05-04,Kios Dahlia,Lettuce,0.32
+2025-05-04,Kios Dahlia,Lunch box,37
+2025-05-04,Kios Dahlia,Meatballs,46
+2025-05-04,Kios Dahlia,Plastic cup,18
+2025-05-04,Kios Dahlia,Rice,5.0
+2025-05-04,Kios Dahlia,Soy sauce,0.36
+2025-05-04,Kios Dahlia,Sugar,1.06
+2025-05-04,Kios Dahlia,Tea leaves,1
+2025-05-04,Kios Dahlia,Tomato,0.58
+2025-05-04,Resto Melati,Beef slices,2.84
+2025-05-04,Resto Melati,Chicken thigh,9.11
+2025-05-04,Resto Melati,Chili,0.62
+2025-05-04,Resto Melati,Coffee beans,0.64
+2025-05-04,Resto Melati,Cooking oil,3.98
+2025-05-04,Resto Melati,Flour,2.3
+2025-05-04,Resto Melati,Fresh noodles,29
+2025-05-04,Resto Melati,Garlic,0.53
+2025-05-04,Resto Melati,Lettuce,1.49
+2025-05-04,Resto Melati,Lunch box,45
+2025-05-04,Resto Melati,Milk,4.9
+2025-05-04,Resto Melati,Plastic cup,41
+2025-05-04,Resto Melati,Rice,14.01
+2025-05-04,Resto Melati,Soy sauce,0.89
+2025-05-04,Resto Melati,Sugar,2.54
+2025-05-04,Resto Melati,Tea leaves,1
+2025-05-04,Resto Melati,Tomato,1.97
+2025-05-05,Kios Dahlia,Chicken thigh,3.12
+2025-05-05,Kios Dahlia,Chili,0.52
+2025-05-05,Kios Dahlia,Cooking oil,3.1
+2025-05-05,Kios Dahlia,Flour,1.31
+2025-05-05,Kios Dahlia,Fresh noodles,17
+2025-05-05,Kios Dahlia,Garlic,0.33
+2025-05-05,Kios Dahlia,Lettuce,0.48
+2025-05-05,Kios Dahlia,Lunch box,63
+2025-05-05,Kios Dahlia,Meatballs,69
+2025-05-05,Kios Dahlia,Plastic cup,22
+2025-05-05,Kios Dahlia,Rice,9.2
+2025-05-05,Kios Dahlia,Soy sauce,0.52
+2025-05-05,Kios Dahlia,Sugar,0.84
+2025-05-05,Kios Dahlia,Tea leaves,2
+2025-05-05,Kios Dahlia,Tomato,0.94
+2025-05-05,Resto Melati,Beef slices,2.03
+2025-05-05,Resto Melati,Chicken thigh,6.35
+2025-05-05,Resto Melati,Chili,0.54
+2025-05-05,Resto Melati,Coffee beans,0.43
+2025-05-05,Resto Melati,Cooking oil,2.97
+2025-05-05,Resto Melati,Flour,1.53
+2025-05-05,Resto Melati,Fresh noodles,20
+2025-05-05,Resto Melati,Garlic,0.81
+2025-05-05,Resto Melati,Lettuce,1.33
+2025-05-05,Resto Melati,Lunch box,40
+2025-05-05,Resto Melati,Milk,3.64
+2025-05-05,Resto Melati,Plastic cup,31
+2025-05-05,Resto Melati,Rice,9.42
+2025-05-05,Resto Melati,Soy sauce,0.6
+2025-05-05,Resto Melati,Sugar,1.99
+2025-05-05,Resto Melati,Tea leaves,1
+2025-05-05,Resto Melati,Tomato,1.3
+2025-05-06,Kios Dahlia,Chicken thigh,4.79
+2025-05-06,Kios Dahlia,Chili,0.58
+2025-05-06,Kios Dahlia,Cooking oil,2.68
+2025-05-06,Kios Dahlia,Flour,1.05
+2025-05-06,Kios Dahlia,Fresh noodles,14
+2025-05-06,Kios Dahlia,Garlic,0.45
+2025-05-06,Kios Dahlia,Lettuce,0.54
+2025-05-06,Kios Dahlia,Lunch box,52
+2025-05-06,Kios Dahlia,Meatballs,71
+2025-05-06,Kios Dahlia,Plastic cup,32
+2025-05-06,Kios Dahlia,Rice,8.0
+2025-05-06,Kios Dahlia,Soy sauce,0.53
+2025-05-06,Kios Dahlia,Sugar,1.14
+2025-05-06,Kios Dahlia,Tea leaves,1
+2025-05-06,Kios Dahlia,Tomato,0.86
+2025-05-06,Resto Melati,Beef slices,3.13
+2025-05-06,Resto Melati,Chicken thigh,8.13
+2025-05-06,Resto Melati,Chili,0.48
+2025-05-06,Resto Melati,Coffee beans,0.28
+2025-05-06,Resto Melati,Cooking oil,2.87
+2025-05-06,Resto Melati,Flour,1.75
+2025-05-06,Resto Melati,Fresh noodles,25
+2025-05-06,Resto Melati,Garlic,0.66
+2025-05-06,Resto Melati,Lettuce,0.93
+2025-05-06,Resto Melati,Lunch box,18
+2025-05-06,Resto Melati,Milk,2.49
+2025-05-06,Resto Melati,Plastic cup,24
+2025-05-06,Resto Melati,Rice,9.43
+2025-05-06,Resto Melati,Soy sauce,0.67
+2025-05-06,Resto Melati,Sugar,1.83
+2025-05-06,Resto Melati,Tea leaves,1
+2025-05-06,Resto Melati,Tomato,1.31
+2025-05-07,Kios Dahlia,Chicken thigh,5.66
+2025-05-07,Kios Dahlia,Chili,0.5
+2025-05-07,Kios Dahlia,Cooking oil,2.25
+2025-05-07,Kios Dahlia,Flour,1.36
+2025-05-07,Kios Dahlia,Fresh noodles,15
+2025-05-07,Kios Dahlia,Garlic,0.41
+2025-05-07,Kios Dahlia,Lettuce,0.48
+2025-05-07,Kios Dahlia,Lunch box,55
+2025-05-07,Kios Dahlia,Meatballs,75
+2025-05-07,Kios Dahlia,Plastic cup,33
+2025-05-07,Kios Dahlia,Rice,10.28
+2025-05-07,Kios Dahlia,Soy sauce,0.53
+2025-05-07,Kios Dahlia,Sugar,1.53
+2025-05-07,Kios Dahlia,Tea leaves,1
+2025-05-07,Kios Dahlia,Tomato,0.72
+2025-05-07,Resto Melati,Beef slices,3.15
+2025-05-07,Resto Melati,Chicken thigh,7.38
+2025-05-07,Resto Melati,Chili,0.58
+2025-05-07,Resto Melati,Coffee beans,0.41
+2025-05-07,Resto Melati,Cooking oil,2.62
+2025-05-07,Resto Melati,Flour,1.85
+2025-05-07,Resto Melati,Fresh noodles,24
+2025-05-07,Resto Melati,Garlic,0.73
+2025-05-07,Resto Melati,Lettuce,1.55
+2025-05-07,Resto Melati,Lunch box,33
+2025-05-07,Resto Melati,Milk,2.91
+2025-05-07,Resto Melati,Plastic cup,30
+2025-05-07,Resto Melati,Rice,3.76
+2025-05-07,Resto Melati,Soy sauce,0.63
+2025-05-07,Resto Melati,Sugar,1.24
+2025-05-07,Resto Melati,Tea leaves,1
+2025-05-07,Resto Melati,Tomato,1.94
+2025-05-08,Kios Dahlia,Chicken thigh,2.77
+2025-05-08,Kios Dahlia,Chili,0.62
+2025-05-08,Kios Dahlia,Cooking oil,1.73
+2025-05-08,Kios Dahlia,Flour,0.95
+2025-05-08,Kios Dahlia,Fresh noodles,15
+2025-05-08,Kios Dahlia,Garlic,0.47
+2025-05-08,Kios Dahlia,Lettuce,0.54
+2025-05-08,Kios Dahlia,Lunch box,53
+2025-05-08,Kios Dahlia,Meatballs,79
+2025-05-08,Kios Dahlia,Plastic cup,23
+2025-05-08,Kios Dahlia,Rice,6.67
+2025-05-08,Kios Dahlia,Soy sauce,0.45
+2025-05-08,Kios Dahlia,Sugar,0.8
+2025-05-08,Kios Dahlia,Tea leaves,1
+2025-05-08,Kios Dahlia,Tomato,0.87
+2025-05-08,Resto Melati,Beef slices,2.94
+2025-05-08,Resto Melati,Chicken thigh,6.09
+2025-05-08,Resto Melati,Chili,0.67
+2025-05-08,Resto Melati,Coffee beans,0.42
+2025-05-08,Resto Melati,Cooking oil,3.45
+2025-05-08,Resto Melati,Flour,1.8
+2025-05-08,Resto Melati,Fresh noodles,18
+2025-05-08,Resto Melati,Garlic,0.84
+2025-05-08,Resto Melati,Lettuce,1.66
+2025-05-08,Resto Melati,Lunch box,41
+2025-05-08,Resto Melati,Milk,4.87
+2025-05-08,Resto Melati,Plastic cup,31
+2025-05-08,Resto Melati,Rice,13.4
+2025-05-08,Resto Melati,Soy sauce,0.65
+2025-05-08,Resto Melati,Sugar,2.58
+2025-05-08,Resto Melati,Tea leaves,2
+2025-05-08,Resto Melati,Tomato,1.61
+2025-05-09,Kios Dahlia,Chicken thigh,3.46
+2025-05-09,Kios Dahlia,Chili,0.38
+2025-05-09,Kios Dahlia,Cooking oil,1.91
+2025-05-09,Kios Dahlia,Flour,1.56
+2025-05-09,Kios Dahlia,Fresh noodles,16
+2025-05-09,Kios Dahlia,Garlic,0.44
+2025-05-09,Kios Dahlia,Lettuce,0.45
+2025-05-09,Kios Dahlia,Lunch box,55
+2025-05-09,Kios Dahlia,Meatballs,68
+2025-05-09,Kios Dahlia,Plastic cup,28
+2025-05-09,Kios Dahlia,Rice,8.98
+2025-05-09,Kios Dahlia,Soy sauce,0.47
+2025-05-09,Kios Dahlia,Sugar,1.32
+2025-05-09,Kios Dahlia,Tea leaves,2
+2025-05-09,Kios Dahlia,Tomato,0.95
+2025-05-09,Resto Melati,Beef slices,3.11
+2025-05-09,Resto Melati,Chicken thigh,7.08
+2025-05-09,Resto Melati,Chili,0.75
+2025-05-09,Resto Melati,Coffee beans,0.53
+2025-05-09,Resto Melati,Cooking oil,2.97
+2025-05-09,Resto Melati,Flour,1.49
+2025-05-09,Resto Melati,Fresh noodles,22
+2025-05-09,Resto Melati,Garlic,0.94
+2025-05-09,Resto Melati,Lettuce,1.26
+2025-05-09,Resto Melati,Lunch box,38
+2025-05-09,Resto Melati,Milk,5.03
+2025-05-09,Resto Melati,Plastic cup,28
+2025-05-09,Resto Melati,Rice,11.26
+2025-05-09,Resto Melati,Soy sauce,0.75
+2025-05-09,Resto Melati,Sugar,2.42
+2025-05-09,Resto Melati,Tea leaves,1
+2025-05-09,Resto Melati,Tomato,1.86
+2025-05-10,Kios Dahlia,Chicken thigh,2.7
+2025-05-10,Kios Dahlia,Chili,0.44
+2025-05-10,Kios Dahlia,Cooking oil,1.94
+2025-05-10,Kios Dahlia,Flour,1.09
+2025-05-10,Kios Dahlia,Fresh noodles,13
+2025-05-10,Kios Dahlia,Garlic,0.35
+2025-05-10,Kios Dahlia,Lettuce,0.35
+2025-05-10,Kios Dahlia,Lunch box,27
+2025-05-10,Kios Dahlia,Meatballs,53
+2025-05-10,Kios Dahlia,Plastic cup,23
+2025-05-10,Kios Dahlia,Rice,3.83
+2025-05-10,Kios Dahlia,Soy sauce,0.4
+2025-05-10,Kios Dahlia,Sugar,0.95
+2025-05-10,Kios Dahlia,Tea leaves,1
+2025-05-10,Kios Dahlia,Tomato,0.67
+2025-05-10,Resto Melati,Beef slices,2.67
+2025-05-10,Resto Melati,Chicken thigh,10.14
+2025-05-10,Resto Melati,Chili,0.73
+2025-05-10,Resto Melati,Coffee beans,0.34
+2025-05-10,Resto Melati,Cooking oil,4.03
+2025-05-10,Resto Melati,Flour,2.39
+2025-05-10,Resto Melati,Fresh noodles,31
+2025-05-10,Resto Melati,Garlic,0.95
+2025-05-10,Resto Melati,Lettuce,2.03
+2025-05-10,Resto Melati,Lunch box,58
+2025-05-10,Resto Melati,Milk,6.55
+2025-05-10,Resto Melati,Plastic cup,48
+2025-05-10,Resto Melati,Rice,11.04
+2025-05-10,Resto Melati,Soy sauce,1.13
+2025-05-10,Resto Melati,Sugar,2.27
+2025-05-10,Resto Melati,Tea leaves,2
+2025-05-10,Resto Melati,Tomato,1.66
+2025-05-11,Kios Dahlia,Chicken thigh,3.35
+2025-05-11,Kios Dahlia,Chili,0.49
+2025-05-11,Kios Dahlia,Cooking oil,1.9
+2025-05-11,Kios Dahlia,Flour,1.08
+2025-05-11,Kios Dahlia,Fresh noodles,9
+2025-05-11,Kios Dahlia,Garlic,0.15
+2025-05-11,Kios Dahlia,Lettuce,0.36
+2025-05-11,Kios Dahlia,Lunch box,30
+2025-05-11,Kios Dahlia,Meatballs,82
+2025-05-11,Kios Dahlia,Plastic cup,26
+2025-05-11,Kios Dahlia,Rice,4.72
+2025-05-11,Kios Dahlia,Soy sauce,0.32
+2025-05-11,Kios Dahlia,Sugar,1.32
+2025-05-11,Kios Dahlia,Tea leaves,1
+2025-05-11,Kios Dahlia,Tomato,0.44
+2025-05-11,Resto Melati,Beef slices,3.21
+2025-05-11,Resto Melati,Chicken thigh,7.92
+2025-05-11,Resto Melati,Chili,0.96
+2025-05-11,Resto Melati,Coffee beans,0.58
+2025-05-11,Resto Melati,Cooking oil,3.85
+2025-05-11,Resto Melati,Flour,2.13
+2025-05-11,Resto Melati,Fresh noodles,25
+2025-05-11,Resto Melati,Garlic,0.93
+2025-05-11,Resto Melati,Lettuce,1.01
+2025-05-11,Resto Melati,Lunch box,35
+2025-05-11,Resto Melati,Milk,3.4
+2025-05-11,Resto Melati,Plastic cup,40
+2025-05-11,Resto Melati,Rice,15.52
+2025-05-11,Resto Melati,Soy sauce,0.91
+2025-05-11,Resto Melati,Sugar,2.55
+2025-05-11,Resto Melati,Tea leaves,2
+2025-05-11,Resto Melati,Tomato,1.84
+2025-05-12,Kios Dahlia,Chicken thigh,4.5
+2025-05-12,Kios Dahlia,Chili,0.48
+2025-05-12,Kios Dahlia,Cooking oil,2.78
+2025-05-12,Kios Dahlia,Flour,1.63
+2025-05-12,Kios Dahlia,Fresh noodles,18
+2025-05-12,Kios Dahlia,Garlic,0.45
+2025-05-12,Kios Dahlia,Lettuce,0.51
+2025-05-12,Kios Dahlia,Lunch box,41
+2025-05-12,Kios Dahlia,Meatballs,99
+2025-05-12,Kios Dahlia,Plastic cup,34
+2025-05-12,Kios Dahlia,Rice,7.16
+2025-05-12,Kios Dahlia,Soy sauce,0.59
+2025-05-12,Kios Dahlia,Sugar,1.39
+2025-05-12,Kios Dahlia,Tea leaves,2
+2025-05-12,Kios Dahlia,Tomato,0.86
+2025-05-12,Resto Melati,Beef slices,1.68
+2025-05-12,Resto Melati,Chicken thigh,8.54
+2025-05-12,Resto Melati,Chili,0.48
+2025-05-12,Resto Melati,Coffee beans,0.43
+2025-05-12,Resto Melati,Cooking oil,3.36
+2025-05-12,Resto Melati,Flour,1.8
+2025-05-12,Resto Melati,Fresh noodles,26
+2025-05-12,Resto Melati,Garlic,0.58
+2025-05-12,Resto Melati,Lettuce,1.19
+2025-05-12,Resto Melati,Lunch box,32
+2025-05-12,Resto Melati,Milk,3.11
+2025-05-12,Resto Melati,Plastic cup,26
+2025-05-12,Resto Melati,Rice,8.45
+2025-05-12,Resto Melati,Soy sauce,0.54
+2025-05-12,Resto Melati,Sugar,1.28
+2025-05-12,Resto Melati,Tea leaves,1
+2025-05-12,Resto Melati,Tomato,1.73
+2025-05-13,Kios Dahlia,Chicken thigh,5.39
+2025-05-13,Kios Dahlia,Chili,0.43
+2025-05-13,Kios Dahlia,Cooking oil,1.89
+2025-05-13,Kios Dahlia,Flour,1.39
+2025-05-13,Kios Dahlia,Fresh noodles,17
+2025-05-13,Kios Dahlia,Garlic,0.42
+2025-05-13,Kios Dahlia,Lettuce,0.3
+2025-05-13,Kios Dahlia,Lunch box,45
+2025-05-13,Kios Dahlia,Meatballs,78
+2025-05-13,Kios Dahlia,Plastic cup,24
+2025-05-13,Kios Dahlia,Rice,4.91
+2025-05-13,Kios Dahlia,Soy sauce,0.59
+2025-05-13,Kios Dahlia,Sugar,1.38
+2025-05-13,Kios Dahlia,Tea leaves,1
+2025-05-13,Kios Dahlia,Tomato,1.09
+2025-05-13,Resto Melati,Beef slices,2.02
+2025-05-13,Resto Melati,Chicken thigh,5.72
+2025-05-13,Resto Melati,Chili,0.6
+2025-05-13,Resto Melati,Coffee beans,0.4
+2025-05-13,Resto Melati,Cooking oil,2.72
+2025-05-13,Resto Melati,Flour,1.81
+2025-05-13,Resto Melati,Fresh noodles,19
+2025-05-13,Resto Melati,Garlic,0.67
+2025-05-13,Resto Melati,Lettuce,0.86
+2025-05-13,Resto Melati,Lunch box,30
+2025-05-13,Resto Melati,Milk,4.02
+2025-05-13,Resto Melati,Plastic cup,26
+2025-05-13,Resto Melati,Rice,10.28
+2025-05-13,Resto Melati,Soy sauce,0.6
+2025-05-13,Resto Melati,Sugar,1.17
+2025-05-13,Resto Melati,Tea leaves,1
+2025-05-13,Resto Melati,Tomato,1.61
+2025-05-14,Kios Dahlia,Chicken thigh,4.38
+2025-05-14,Kios Dahlia,Chili,0.56
+2025-05-14,Kios Dahlia,Cooking oil,2.31
+2025-05-14,Kios Dahlia,Flour,1.0
+2025-05-14,Kios Dahlia,Fresh noodles,17
+2025-05-14,Kios Dahlia,Garlic,0.37
+2025-05-14,Kios Dahlia,Lettuce,0.44
+2025-05-14,Kios Dahlia,Lunch box,57
+2025-05-14,Kios Dahlia,Meatballs,79
+2025-05-14,Kios Dahlia,Plastic cup,31
+2025-05-14,Kios Dahlia,Rice,8.64
+2025-05-14,Kios Dahlia,Soy sauce,0.6
+2025-05-14,Kios Dahlia,Sugar,1.21
+2025-05-14,Kios Dahlia,Tea leaves,1
+2025-05-14,Kios Dahlia,Tomato,0.83
+2025-05-14,Resto Melati,Beef slices,2.17
+2025-05-14,Resto Melati,Chicken thigh,6.61
+2025-05-14,Resto Melati,Chili,0.72
+2025-05-14,Resto Melati,Coffee beans,0.45
+2025-05-14,Resto Melati,Cooking oil,3.34
+2025-05-14,Resto Melati,Flour,1.8
+2025-05-14,Resto Melati,Fresh noodles,23
+2025-05-14,Resto Melati,Garlic,0.74
+2025-05-14,Resto Melati,Lettuce,1.52
+2025-05-14,Resto Melati,Lunch box,32
+2025-05-14,Resto Melati,Milk,2.69
+2025-05-14,Resto Melati,Plastic cup,26
+2025-05-14,Resto Melati,Rice,8.57
+2025-05-14,Resto Melati,Soy sauce,0.43
+2025-05-14,Resto Melati,Sugar,1.87
+2025-05-14,Resto Melati,Tea leaves,1
+2025-05-14,Resto Melati,Tomato,1.69
+2025-05-15,Kios Dahlia,Chicken thigh,4.05
+2025-05-15,Kios Dahlia,Chili,0.57
+2025-05-15,Kios Dahlia,Cooking oil,1.96
+2025-05-15,Kios Dahlia,Flour,1.24
+2025-05-15,Kios Dahlia,Fresh noodles,16
+2025-05-15,Kios Dahlia,Garlic,0.42
+2025-05-15,Kios Dahlia,Lettuce,0.29
+2025-05-15,Kios Dahlia,Lunch box,61
+2025-05-15,Kios Dahlia,Meatballs,80
+2025-05-15,Kios Dahlia,Plastic cup,26
+2025-05-15,Kios Dahlia,Rice,6.59
+2025-05-15,Kios Dahlia,Soy sauce,0.48
+2025-05-15,Kios Dahlia,Sugar,1.33
+2025-05-15,Kios Dahlia,Tea leaves,1
+2025-05-15,Kios Dahlia,Tomato,0.93
+2025-05-15,Resto Melati,Beef slices,2.3
+2025-05-15,Resto Melati,Chicken thigh,8.88
+2025-05-15,Resto Melati,Chili,0.58
+2025-05-15,Resto Melati,Coffee beans,0.48
+2025-05-15,Resto Melati,Cooking oil,2.11
+2025-05-15,Resto Melati,Flour,2.47
+2025-05-15,Resto Melati,Fresh noodles,25
+2025-05-15,Resto Melati,Garlic,0.8
+2025-05-15,Resto Melati,Lettuce,1.52
+2025-05-15,Resto Melati,Lunch box,28
+2025-05-15,Resto Melati,Milk,4.35
+2025-05-15,Resto Melati,Plastic cup,20
+2025-05-15,Resto Melati,Rice,8.3
+2025-05-15,Resto Melati,Soy sauce,0.57
+2025-05-15,Resto Melati,Sugar,2.0
+2025-05-15,Resto Melati,Tea leaves,2
+2025-05-15,Resto Melati,Tomato,1.58
+2025-05-16,Kios Dahlia,Chicken thigh,3.83
+2025-05-16,Kios Dahlia,Chili,0.37
+2025-05-16,Kios Dahlia,Cooking oil,2.0
+2025-05-16,Kios Dahlia,Flour,1.12
+2025-05-16,Kios Dahlia,Fresh noodles,13
+2025-05-16,Kios Dahlia,Garlic,0.44
+2025-05-16,Kios Dahlia,Lettuce,0.45
+2025-05-16,Kios Dahlia,Lunch box,49
+2025-05-16,Kios Dahlia,Meatballs,85
+2025-05-16,Kios Dahlia,Plastic cup,27
+2025-05-16,Kios Dahlia,Rice,7.87
+2025-05-16,Kios Dahlia,Soy sauce,0.39
+2025-05-16,Kios Dahlia,Sugar,1.34
+2025-05-16,Kios Dahlia,Tea leaves,2
+2025-05-16,Kios Dahlia,Tomato,0.8
+2025-05-16,Resto Melati,Beef slices,3.14
+2025-05-16,Resto Melati,Chicken thigh,9.42
+2025-05-16,Resto Melati,Chili,0.71
+2025-05-16,Resto Melati,Coffee beans,0.55
+2025-05-16,Resto Melati,Cooking oil,3.41
+2025-05-16,Resto Melati,Flour,1.79
+2025-05-16,Resto Melati,Fresh noodles,20
+2025-05-16,Resto Melati,Garlic,0.56
+2025-05-16,Resto Melati,Lettuce,1.59
+2025-05-16,Resto Melati,Lunch box,39
+2025-05-16,Resto Melati,Milk,3.95
+2025-05-16,Resto Melati,Plastic cup,26
+2025-05-16,Resto Melati,Rice,13.74
+2025-05-16,Resto Melati,Soy sauce,0.59
+2025-05-16,Resto Melati,Sugar,2.04
+2025-05-16,Resto Melati,Tea leaves,1
+2025-05-16,Resto Melati,Tomato,2.14
+2025-05-17,Kios Dahlia,Chicken thigh,4.15
+2025-05-17,Kios Dahlia,Chili,0.36
+2025-05-17,Kios Dahlia,Cooking oil,2.02
+2025-05-17,Kios Dahlia,Flour,0.96
+2025-05-17,Kios Dahlia,Fresh noodles,12
+2025-05-17,Kios Dahlia,Garlic,0.35
+2025-05-17,Kios Dahlia,Lettuce,0.42
+2025-05-17,Kios Dahlia,Lunch box,56
+2025-05-17,Kios Dahlia,Meatballs,64
+2025-05-17,Kios Dahlia,Plastic cup,19
+2025-05-17,Kios Dahlia,Rice,8.15
+2025-05-17,Kios Dahlia,Soy sauce,0.41
+2025-05-17,Kios Dahlia,Sugar,1.07
+2025-05-17,Kios Dahlia,Tea leaves,1
+2025-05-17,Kios Dahlia,Tomato,0.72
+2025-05-17,Resto Melati,Beef slices,2.71
+2025-05-17,Resto Melati,Chicken thigh,8.33
+2025-05-17,Resto Melati,Chili,0.66
+2025-05-17,Resto Melati,Coffee beans,0.51
+2025-05-17,Resto Melati,Cooking oil,4.01
+2025-05-17,Resto Melati,Flour,3.1
+2025-05-17,Resto Melati,Fresh noodles,36
+2025-05-17,Resto Melati,Garlic,1.04
+2025-05-17,Resto Melati,Lettuce,1.51
+2025-05-17,Resto Melati,Lunch box,38
+2025-05-17,Resto Melati,Milk,5.68
+2025-05-17,Resto Melati,Plastic cup,27
+2025-05-17,Resto Melati,Rice,13.67
+2025-05-17,Resto Melati,Soy sauce,0.86
+2025-05-17,Resto Melati,Sugar,2.55
+2025-05-17,Resto Melati,Tea leaves,2
+2025-05-17,Resto Melati,Tomato,2.59
+2025-05-18,Kios Dahlia,Chicken thigh,2.61
+2025-05-18,Kios Dahlia,Chili,0.43
+2025-05-18,Kios Dahlia,Cooking oil,1.31
+2025-05-18,Kios Dahlia,Flour,0.98
+2025-05-18,Kios Dahlia,Fresh noodles,13
+2025-05-18,Kios Dahlia,Garlic,0.32
+2025-05-18,Kios Dahlia,Lettuce,0.35
+2025-05-18,Kios Dahlia,Lunch box,50
+2025-05-18,Kios Dahlia,Meatballs,60
+2025-05-18,Kios Dahlia,Plastic cup,25
+2025-05-18,Kios Dahlia,Rice,6.53
+2025-05-18,Kios Dahlia,Soy sauce,0.39
+2025-05-18,Kios Dahlia,Sugar,0.83
+2025-05-18,Kios Dahlia,Tea leaves,1
+2025-05-18,Kios Dahlia,Tomato,0.67
+2025-05-18,Resto Melati,Beef slices,4.39
+2025-05-18,Resto Melati,Chicken thigh,5.97
+2025-05-18,Resto Melati,Chili,0.63
+2025-05-18,Resto Melati,Coffee beans,0.43
+2025-05-18,Resto Melati,Cooking oil,3.82
+2025-05-18,Resto Melati,Flour,1.79
+2025-05-18,Resto Melati,Fresh noodles,27
+2025-05-18,Resto Melati,Garlic,1.09
+2025-05-18,Resto Melati,Lettuce,1.29
+2025-05-18,Resto Melati,Lunch box,37
+2025-05-18,Resto Melati,Milk,5.06
+2025-05-18,Resto Melati,Plastic cup,38
+2025-05-18,Resto Melati,Rice,9.4
+2025-05-18,Resto Melati,Soy sauce,0.7
+2025-05-18,Resto Melati,Sugar,1.81
+2025-05-18,Resto Melati,Tea leaves,2
+2025-05-18,Resto Melati,Tomato,2.34
+2025-05-19,Kios Dahlia,Chicken thigh,4.1
+2025-05-19,Kios Dahlia,Chili,0.53
+2025-05-19,Kios Dahlia,Cooking oil,2.53
+2025-05-19,Kios Dahlia,Flour,1.19
+2025-05-19,Kios Dahlia,Fresh noodles,9
+2025-05-19,Kios Dahlia,Garlic,0.55
+2025-05-19,Kios Dahlia,Lettuce,0.5
+2025-05-19,Kios Dahlia,Lunch box,64
+2025-05-19,Kios Dahlia,Meatballs,63
+2025-05-19,Kios Dahlia,Plastic cup,32
+2025-05-19,Kios Dahlia,Rice,8.78
+2025-05-19,Kios Dahlia,Soy sauce,0.54
+2025-05-19,Kios Dahlia,Sugar,1.67
+2025-05-19,Kios Dahlia,Tea leaves,1
+2025-05-19,Kios Dahlia,Tomato,1.24
+2025-05-19,Resto Melati,Beef slices,2.07
+2025-05-19,Resto Melati,Chicken thigh,6.71
+2025-05-19,Resto Melati,Chili,0.54
+2025-05-19,Resto Melati,Coffee beans,0.29
+2025-05-19,Resto Melati,Cooking oil,1.8
+2025-05-19,Resto Melati,Flour,1.46
+2025-05-19,Resto Melati,Fresh noodles,18
+2025-05-19,Resto Melati,Garlic,0.6
+2025-05-19,Resto Melati,Lettuce,1.31
+2025-05-19,Resto Melati,Lunch box,37
+2025-05-19,Resto Melati,Milk,3.68
+2025-05-19,Resto Melati,Plastic cup,17
+2025-05-19,Resto Melati,Rice,10.75
+2025-05-19,Resto Melati,Soy sauce,0.57
+2025-05-19,Resto Melati,Sugar,1.51
+2025-05-19,Resto Melati,Tea leaves,1
+2025-05-19,Resto Melati,Tomato,1.2
+2025-05-20,Kios Dahlia,Chicken thigh,3.78
+2025-05-20,Kios Dahlia,Chili,0.4
+2025-05-20,Kios Dahlia,Cooking oil,2.55
+2025-05-20,Kios Dahlia,Flour,1.04
+2025-05-20,Kios Dahlia,Fresh noodles,12
+2025-05-20,Kios Dahlia,Garlic,0.36
+2025-05-20,Kios Dahlia,Lettuce,0.46
+2025-05-20,Kios Dahlia,Lunch box,75
+2025-05-20,Kios Dahlia,Meatballs,93
+2025-05-20,Kios Dahlia,Plastic cup,25
+2025-05-20,Kios Dahlia,Rice,8.78
+2025-05-20,Kios Dahlia,Soy sauce,0.43
+2025-05-20,Kios Dahlia,Sugar,1.75
+2025-05-20,Kios Dahlia,Tea leaves,1
+2025-05-20,Kios Dahlia,Tomato,0.95
+2025-05-20,Resto Melati,Beef slices,2.63
+2025-05-20,Resto Melati,Chicken thigh,8.09
+2025-05-20,Resto Melati,Chili,0.57
+2025-05-20,Resto Melati,Coffee beans,0.37
+2025-05-20,Resto Melati,Cooking oil,3.16
+2025-05-20,Resto Melati,Flour,2.08
+2025-05-20,Resto Melati,Fresh noodles,18
+2025-05-20,Resto Melati,Garlic,0.34
+2025-05-20,Resto Melati,Lettuce,1.1
+2025-05-20,Resto Melati,Lunch box,33
+2025-05-20,Resto Melati,Milk,2.89
+2025-05-20,Resto Melati,Plastic cup,23
+2025-05-20,Resto Melati,Rice,11.16
+2025-05-20,Resto Melati,Soy sauce,0.69
+2025-05-20,Resto Melati,Sugar,1.3
+2025-05-20,Resto Melati,Tea leaves,2
+2025-05-20,Resto Melati,Tomato,2.11
+2025-05-21,Kios Dahlia,Chicken thigh,3.92
+2025-05-21,Kios Dahlia,Chili,0.5
+2025-05-21,Kios Dahlia,Cooking oil,2.57
+2025-05-21,Kios Dahlia,Flour,1.08
+2025-05-21,Kios Dahlia,Fresh noodles,16
+2025-05-21,Kios Dahlia,Garlic,0.39
+2025-05-21,Kios Dahlia,Lettuce,0.47
+2025-05-21,Kios Dahlia,Lunch box,43
+2025-05-21,Kios Dahlia,Meatballs,73
+2025-05-21,Kios Dahlia,Plastic cup,32
+2025-05-21,Kios Dahlia,Rice,7.9
+2025-05-21,Kios Dahlia,Soy sauce,0.51
+2025-05-21,Kios Dahlia,Sugar,1.5
+2025-05-21,Kios Dahlia,Tea leaves,1
+2025-05-21,Kios Dahlia,Tomato,0.64
+2025-05-21,Resto Melati,Beef slices,1.7
+2025-05-21,Resto Melati,Chicken thigh,8.35
+2025-05-21,Resto Melati,Chili,0.58
+2025-05-21,Resto Melati,Coffee beans,0.5
+2025-05-21,Resto Melati,Cooking oil,2.6
+2025-05-21,Resto Melati,Flour,1.41
+2025-05-21,Resto Melati,Fresh noodles,15
+2025-05-21,Resto Melati,Garlic,0.71
+2025-05-21,Resto Melati,Lettuce,1.43
+2025-05-21,Resto Melati,Lunch box,27
+2025-05-21,Resto Melati,Milk,3.08
+2025-05-21,Resto Melati,Plastic cup,34
+2025-05-21,Resto Melati,Rice,9.57
+2025-05-21,Resto Melati,Soy sauce,0.66
+2025-05-21,Resto Melati,Sugar,1.88
+2025-05-21,Resto Melati,Tea leaves,2
+2025-05-21,Resto Melati,Tomato,1.74
+2025-05-22,Kios Dahlia,Chicken thigh,5.16
+2025-05-22,Kios Dahlia,Chili,0.57
+2025-05-22,Kios Dahlia,Cooking oil,2.54
+2025-05-22,Kios Dahlia,Flour,1.2
+2025-05-22,Kios Dahlia,Fresh noodles,18
+2025-05-22,Kios Dahlia,Garlic,0.52
+2025-05-22,Kios Dahlia,Lettuce,0.39
+2025-05-22,Kios Dahlia,Lunch box,40
+2025-05-22,Kios Dahlia,Meatballs,68
+2025-05-22,Kios Dahlia,Plastic cup,25
+2025-05-22,Kios Dahlia,Rice,8.4
+2025-05-22,Kios Dahlia,Soy sauce,0.52
+2025-05-22,Kios Dahlia,Sugar,1.62
+2025-05-22,Kios Dahlia,Tea leaves,1
+2025-05-22,Kios Dahlia,Tomato,0.99
+2025-05-22,Resto Melati,Beef slices,2.87
+2025-05-22,Resto Melati,Chicken thigh,6.29
+2025-05-22,Resto Melati,Chili,0.63
+2025-05-22,Resto Melati,Coffee beans,0.24
+2025-05-22,Resto Melati,Cooking oil,2.66
+2025-05-22,Resto Melati,Flour,1.98
+2025-05-22,Resto Melati,Fresh noodles,17
+2025-05-22,Resto Melati,Garlic,0.65
+2025-05-22,Resto Melati,Lettuce,0.93
+2025-05-22,Resto Melati,Lunch box,36
+2025-05-22,Resto Melati,Milk,4.02
+2025-05-22,Resto Melati,Plastic cup,27
+2025-05-22,Resto Melati,Rice,11.69
+2025-05-22,Resto Melati,Soy sauce,0.81
+2025-05-22,Resto Melati,Sugar,1.6
+2025-05-22,Resto Melati,Tea leaves,1
+2025-05-22,Resto Melati,Tomato,1.26
+2025-05-23,Kios Dahlia,Chicken thigh,3.48
+2025-05-23,Kios Dahlia,Chili,0.5
+2025-05-23,Kios Dahlia,Cooking oil,1.82
+2025-05-23,Kios Dahlia,Flour,1.18
+2025-05-23,Kios Dahlia,Fresh noodles,10
+2025-05-23,Kios Dahlia,Garlic,0.48
+2025-05-23,Kios Dahlia,Lettuce,0.58
+2025-05-23,Kios Dahlia,Lunch box,51
+2025-05-23,Kios Dahlia,Meatballs,72
+2025-05-23,Kios Dahlia,Plastic cup,24
+2025-05-23,Kios Dahlia,Rice,10.79
+2025-05-23,Kios Dahlia,Soy sauce,0.51
+2025-05-23,Kios Dahlia,Sugar,1.38
+2025-05-23,Kios Dahlia,Tea leaves,1
+2025-05-23,Kios Dahlia,Tomato,0.78
+2025-05-23,Resto Melati,Beef slices,2.11
+2025-05-23,Resto Melati,Chicken thigh,8.68
+2025-05-23,Resto Melati,Chili,0.66
+2025-05-23,Resto Melati,Coffee beans,0.45
+2025-05-23,Resto Melati,Cooking oil,4.26
+2025-05-23,Resto Melati,Flour,1.56
+2025-05-23,Resto Melati,Fresh noodles,32
+2025-05-23,Resto Melati,Garlic,0.73
+2025-05-23,Resto Melati,Lettuce,1.56
+2025-05-23,Resto Melati,Lunch box,44
+2025-05-23,Resto Melati,Milk,6.2
+2025-05-23,Resto Melati,Plastic cup,30
+2025-05-23,Resto Melati,Rice,14.12
+2025-05-23,Resto Melati,Soy sauce,0.65
+2025-05-23,Resto Melati,Sugar,2.13
+2025-05-23,Resto Melati,Tea leaves,2
+2025-05-23,Resto Melati,Tomato,2.05
+2025-05-24,Kios Dahlia,Chicken thigh,4.11
+2025-05-24,Kios Dahlia,Chili,0.45
+2025-05-24,Kios Dahlia,Cooking oil,1.88
+2025-05-24,Kios Dahlia,Flour,0.82
+2025-05-24,Kios Dahlia,Fresh noodles,10
+2025-05-24,Kios Dahlia,Garlic,0.41
+2025-05-24,Kios Dahlia,Lettuce,0.41
+2025-05-24,Kios Dahlia,Lunch box,34
+2025-05-24,Kios Dahlia,Meatballs,58
+2025-05-24,Kios Dahlia,Plastic cup,35
+2025-05-24,Kios Dahlia,Rice,8.8
+2025-05-24,Kios Dahlia,Soy sauce,0.42
+2025-05-24,Kios Dahlia,Sugar,0.97
+2025-05-24,Kios Dahlia,Tea leaves,2
+2025-05-24,Kios Dahlia,Tomato,0.77
+2025-05-24,Resto Melati,Beef slices,3.27
+2025-05-24,Resto Melati,Chicken thigh,8.82
+2025-05-24,Resto Melati,Chili,0.71
+2025-05-24,Resto Melati,Coffee beans,0.44
+2025-05-24,Resto Melati,Cooking oil,3.72
+2025-05-24,Resto Melati,Flour,3.03
+2025-05-24,Resto Melati,Fresh noodles,28
+2025-05-24,Resto Melati,Garlic,0.82
+2025-05-24,Resto Melati,Lettuce,1.84
+2025-05-24,Resto Melati,Lunch box,53
+2025-05-24,Resto Melati,Milk,5.45
+2025-05-24,Resto Melati,Plastic cup,26
+2025-05-24,Resto Melati,Rice,16.1
+2025-05-24,Resto Melati,Soy sauce,0.83
+2025-05-24,Resto Melati,Sugar,2.63
+2025-05-24,Resto Melati,Tea leaves,2
+2025-05-24,Resto Melati,Tomato,1.94
+2025-05-25,Kios Dahlia,Chicken thigh,2.76
+2025-05-25,Kios Dahlia,Chili,0.37
+2025-05-25,Kios Dahlia,Cooking oil,2.15
+2025-05-25,Kios Dahlia,Flour,1.13
+2025-05-25,Kios Dahlia,Fresh noodles,15
+2025-05-25,Kios Dahlia,Garlic,0.44
+2025-05-25,Kios Dahlia,Lettuce,0.4
+2025-05-25,Kios Dahlia,Lunch box,34
+2025-05-25,Kios Dahlia,Meatballs,62
+2025-05-25,Kios Dahlia,Plastic cup,22
+2025-05-25,Kios Dahlia,Rice,6.63
+2025-05-25,Kios Dahlia,Soy sauce,0.33
+2025-05-25,Kios Dahlia,Sugar,0.91
+2025-05-25,Kios Dahlia,Tea leaves,1
+2025-05-25,Kios Dahlia,Tomato,0.69
+2025-05-25,Resto Melati,Beef slices,3.05
+2025-05-25,Resto Melati,Chicken thigh,9.38
+2025-05-25,Resto Melati,Chili,0.62
+2025-05-25,Resto Melati,Coffee beans,0.61
+2025-05-25,Resto Melati,Cooking oil,4.37
+2025-05-25,Resto Melati,Flour,2.17
+2025-05-25,Resto Melati,Fresh noodles,27
+2025-05-25,Resto Melati,Garlic,0.89
+2025-05-25,Resto Melati,Lettuce,0.95
+2025-05-25,Resto Melati,Lunch box,45
+2025-05-25,Resto Melati,Milk,3.88
+2025-05-25,Resto Melati,Plastic cup,38
+2025-05-25,Resto Melati,Rice,14.36
+2025-05-25,Resto Melati,Soy sauce,0.85
+2025-05-25,Resto Melati,Sugar,2.56
+2025-05-25,Resto Melati,Tea leaves,2
+2025-05-25,Resto Melati,Tomato,2.51
+2025-05-26,Kios Dahlia,Chicken thigh,3.45
+2025-05-26,Kios Dahlia,Chili,0.36
+2025-05-26,Kios Dahlia,Cooking oil,2.2
+2025-05-26,Kios Dahlia,Flour,1.24
+2025-05-26,Kios Dahlia,Fresh noodles,12
+2025-05-26,Kios Dahlia,Garlic,0.56
+2025-05-26,Kios Dahlia,Lettuce,0.44
+2025-05-26,Kios Dahlia,Lunch box,44
+2025-05-26,Kios Dahlia,Meatballs,82
+2025-05-26,Kios Dahlia,Plastic cup,37
+2025-05-26,Kios Dahlia,Rice,10.01
+2025-05-26,Kios Dahlia,Soy sauce,0.52
+2025-05-26,Kios Dahlia,Sugar,1.38
+2025-05-26,Kios Dahlia,Tea leaves,2
+2025-05-26,Kios Dahlia,Tomato,0.86
+2025-05-26,Resto Melati,Beef slices,2.62
+2025-05-26,Resto Melati,Chicken thigh,6.54
+2025-05-26,Resto Melati,Chili,0.51
+2025-05-26,Resto Melati,Coffee beans,0.42
+2025-05-26,Resto Melati,Cooking oil,1.95
+2025-05-26,Resto Melati,Flour,2.14
+2025-05-26,Resto Melati,Fresh noodles,22
+2025-05-26,Resto Melati,Garlic,0.74
+2025-05-26,Resto Melati,Lettuce,0.93
+2025-05-26,Resto Melati,Lunch box,41
+2025-05-26,Resto Melati,Milk,3.33
+2025-05-26,Resto Melati,Plastic cup,22
+2025-05-26,Resto Melati,Rice,10.94
+2025-05-26,Resto Melati,Soy sauce,0.63
+2025-05-26,Resto Melati,Sugar,1.41
+2025-05-26,Resto Melati,Tea leaves,1
+2025-05-26,Resto Melati,Tomato,1.84
+2025-05-27,Kios Dahlia,Chicken thigh,3.19
+2025-05-27,Kios Dahlia,Chili,0.52
+2025-05-27,Kios Dahlia,Cooking oil,1.87
+2025-05-27,Kios Dahlia,Flour,1.09
+2025-05-27,Kios Dahlia,Fresh noodles,16
+2025-05-27,Kios Dahlia,Garlic,0.34
+2025-05-27,Kios Dahlia,Lettuce,0.5
+2025-05-27,Kios Dahlia,Lunch box,54
+2025-05-27,Kios Dahlia,Meatballs,94
+2025-05-27,Kios Dahlia,Plastic cup,35
+2025-05-27,Kios Dahlia,Rice,8.59
+2025-05-27,Kios Dahlia,Soy sauce,0.53
+2025-05-27,Kios Dahlia,Sugar,1.0
+2025-05-27,Kios Dahlia,Tea leaves,2
+2025-05-27,Kios Dahlia,Tomato,0.9
+2025-05-27,Resto Melati,Beef slices,2.53
+2025-05-27,Resto Melati,Chicken thigh,6.38
+2025-05-27,Resto Melati,Chili,0.53
+2025-05-27,Resto Melati,Coffee beans,0.46
+2025-05-27,Resto Melati,Cooking oil,3.14
+2025-05-27,Resto Melati,Flour,1.86
+2025-05-27,Resto Melati,Fresh noodles,23
+2025-05-27,Resto Melati,Garlic,0.62
+2025-05-27,Resto Melati,Lettuce,1.05
+2025-05-27,Resto Melati,Lunch box,32
+2025-05-27,Resto Melati,Milk,2.31
+2025-05-27,Resto Melati,Plastic cup,23
+2025-05-27,Resto Melati,Rice,12.38
+2025-05-27,Resto Melati,Soy sauce,0.63
+2025-05-27,Resto Melati,Sugar,1.72
+2025-05-27,Resto Melati,Tea leaves,1
+2025-05-27,Resto Melati,Tomato,1.7
+2025-05-28,Kios Dahlia,Chicken thigh,6.42
+2025-05-28,Kios Dahlia,Chili,0.52
+2025-05-28,Kios Dahlia,Cooking oil,2.62
+2025-05-28,Kios Dahlia,Flour,0.94
+2025-05-28,Kios Dahlia,Fresh noodles,17
+2025-05-28,Kios Dahlia,Garlic,0.48
+2025-05-28,Kios Dahlia,Lettuce,0.51
+2025-05-28,Kios Dahlia,Lunch box,51
+2025-05-28,Kios Dahlia,Meatballs,103
+2025-05-28,Kios Dahlia,Plastic cup,32
+2025-05-28,Kios Dahlia,Rice,8.07
+2025-05-28,Kios Dahlia,Soy sauce,0.57
+2025-05-28,Kios Dahlia,Sugar,1.53
+2025-05-28,Kios Dahlia,Tea leaves,1
+2025-05-28,Kios Dahlia,Tomato,0.81
+2025-05-28,Resto Melati,Beef slices,2.55
+2025-05-28,Resto Melati,Chicken thigh,7.04
+2025-05-28,Resto Melati,Chili,0.54
+2025-05-28,Resto Melati,Coffee beans,0.59
+2025-05-28,Resto Melati,Cooking oil,3.03
+2025-05-28,Resto Melati,Flour,1.89
+2025-05-28,Resto Melati,Fresh noodles,19
+2025-05-28,Resto Melati,Garlic,0.72
+2025-05-28,Resto Melati,Lettuce,1.13
+2025-05-28,Resto Melati,Lunch box,30
+2025-05-28,Resto Melati,Milk,3.92
+2025-05-28,Resto Melati,Plastic cup,23
+2025-05-28,Resto Melati,Rice,10.45
+2025-05-28,Resto Melati,Soy sauce,0.71
+2025-05-28,Resto Melati,Sugar,1.21
+2025-05-28,Resto Melati,Tea leaves,1
+2025-05-28,Resto Melati,Tomato,2.51
+2025-05-29,Kios Dahlia,Chicken thigh,4.21
+2025-05-29,Kios Dahlia,Chili,0.49
+2025-05-29,Kios Dahlia,Cooking oil,2.12
+2025-05-29,Kios Dahlia,Flour,1.17
+2025-05-29,Kios Dahlia,Fresh noodles,16
+2025-05-29,Kios Dahlia,Garlic,0.58
+2025-05-29,Kios Dahlia,Lettuce,0.44
+2025-05-29,Kios Dahlia,Lunch box,58
+2025-05-29,Kios Dahlia,Meatballs,67
+2025-05-29,Kios Dahlia,Plastic cup,17
+2025-05-29,Kios Dahlia,Rice,9.6
+2025-05-29,Kios Dahlia,Soy sauce,0.53
+2025-05-29,Kios Dahlia,Sugar,1.28
+2025-05-29,Kios Dahlia,Tea leaves,1
+2025-05-29,Kios Dahlia,Tomato,0.68
+2025-05-29,Resto Melati,Beef slices,2.39
+2025-05-29,Resto Melati,Chicken thigh,7.84
+2025-05-29,Resto Melati,Chili,0.45
+2025-05-29,Resto Melati,Coffee beans,0.42
+2025-05-29,Resto Melati,Cooking oil,3.18
+2025-05-29,Resto Melati,Flour,2.14
+2025-05-29,Resto Melati,Fresh noodles,22
+2025-05-29,Resto Melati,Garlic,0.58
+2025-05-29,Resto Melati,Lettuce,0.89
+2025-05-29,Resto Melati,Lunch box,32
+2025-05-29,Resto Melati,Milk,3.11
+2025-05-29,Resto Melati,Plastic cup,34
+2025-05-29,Resto Melati,Rice,9.91
+2025-05-29,Resto Melati,Soy sauce,0.51
+2025-05-29,Resto Melati,Sugar,1.51
+2025-05-29,Resto Melati,Tea leaves,1
+2025-05-29,Resto Melati,Tomato,1.14
+2025-05-30,Kios Dahlia,Chicken thigh,4.82
+2025-05-30,Kios Dahlia,Chili,0.54
+2025-05-30,Kios Dahlia,Cooking oil,1.93
+2025-05-30,Kios Dahlia,Flour,0.91
+2025-05-30,Kios Dahlia,Fresh noodles,14
+2025-05-30,Kios Dahlia,Garlic,0.36
+2025-05-30,Kios Dahlia,Lettuce,0.36
+2025-05-30,Kios Dahlia,Lunch box,60
+2025-05-30,Kios Dahlia,Meatballs,100
+2025-05-30,Kios Dahlia,Plastic cup,26
+2025-05-30,Kios Dahlia,Rice,6.62
+2025-05-30,Kios Dahlia,Soy sauce,0.65
+2025-05-30,Kios Dahlia,Sugar,1.28
+2025-05-30,Kios Dahlia,Tea leaves,2
+2025-05-30,Kios Dahlia,Tomato,0.8
+2025-05-30,Resto Melati,Beef slices,3.69
+2025-05-30,Resto Melati,Chicken thigh,5.86
+2025-05-30,Resto Melati,Chili,0.76
+2025-05-30,Resto Melati,Coffee beans,0.43
+2025-05-30,Resto Melati,Cooking oil,2.78
+2025-05-30,Resto Melati,Flour,1.87
+2025-05-30,Resto Melati,Fresh noodles,26
+2025-05-30,Resto Melati,Garlic,0.85
+2025-05-30,Resto Melati,Lettuce,1.45
+2025-05-30,Resto Melati,Lunch box,41
+2025-05-30,Resto Melati,Milk,4.58
+2025-05-30,Resto Melati,Plastic cup,23
+2025-05-30,Resto Melati,Rice,10.96
+2025-05-30,Resto Melati,Soy sauce,0.57
+2025-05-30,Resto Melati,Sugar,2.49
+2025-05-30,Resto Melati,Tea leaves,3
+2025-05-30,Resto Melati,Tomato,2.21
+2025-05-31,Kios Dahlia,Chicken thigh,3.32
+2025-05-31,Kios Dahlia,Chili,0.52
+2025-05-31,Kios Dahlia,Cooking oil,1.37
+2025-05-31,Kios Dahlia,Flour,1.06
+2025-05-31,Kios Dahlia,Fresh noodles,10
+2025-05-31,Kios Dahlia,Garlic,0.38
+2025-05-31,Kios Dahlia,Lettuce,0.43
+2025-05-31,Kios Dahlia,Lunch box,44
+2025-05-31,Kios Dahlia,Meatballs,62
+2025-05-31,Kios Dahlia,Plastic cup,23
+2025-05-31,Kios Dahlia,Rice,7.38
+2025-05-31,Kios Dahlia,Soy sauce,0.47
+2025-05-31,Kios Dahlia,Sugar,0.92
+2025-05-31,Kios Dahlia,Tea leaves,1
+2025-05-31,Kios Dahlia,Tomato,0.53
+2025-05-31,Resto Melati,Beef slices,2.9
+2025-05-31,Resto Melati,Chicken thigh,12.09
+2025-05-31,Resto Melati,Chili,0.87
+2025-05-31,Resto Melati,Coffee beans,0.49
+2025-05-31,Resto Melati,Cooking oil,4.12
+2025-05-31,Resto Melati,Flour,1.54
+2025-05-31,Resto Melati,Fresh noodles,34
+2025-05-31,Resto Melati,Garlic,1.03
+2025-05-31,Resto Melati,Lettuce,1.33
+2025-05-31,Resto Melati,Lunch box,25
+2025-05-31,Resto Melati,Milk,5.28
+2025-05-31,Resto Melati,Plastic cup,33
+2025-05-31,Resto Melati,Rice,20.9
+2025-05-31,Resto Melati,Soy sauce,0.64
+2025-05-31,Resto Melati,Sugar,2.43
+2025-05-31,Resto Melati,Tea leaves,3
+2025-05-31,Resto Melati,Tomato,2.2
+2025-06-01,Kios Dahlia,Chicken thigh,3.31
+2025-06-01,Kios Dahlia,Chili,0.46
+2025-06-01,Kios Dahlia,Cooking oil,1.64
+2025-06-01,Kios Dahlia,Flour,0.61
+2025-06-01,Kios Dahlia,Fresh noodles,12
+2025-06-01,Kios Dahlia,Garlic,0.25
+2025-06-01,Kios Dahlia,Lettuce,0.28
+2025-06-01,Kios Dahlia,Lunch box,35
+2025-06-01,Kios Dahlia,Meatballs,41
+2025-06-01,Kios Dahlia,Plastic cup,21
+2025-06-01,Kios Dahlia,Rice,6.63
+2025-06-01,Kios Dahlia,Soy sauce,0.46
+2025-06-01,Kios Dahlia,Sugar,0.68
+2025-06-01,Kios Dahlia,Tea leaves,1
+2025-06-01,Kios Dahlia,Tomato,0.58
+2025-06-01,Resto Melati,Beef slices,3.06
+2025-06-01,Resto Melati,Chicken thigh,8.38
+2025-06-01,Resto Melati,Chili,0.73
+2025-06-01,Resto Melati,Coffee beans,0.62
+2025-06-01,Resto Melati,Cooking oil,3.62
+2025-06-01,Resto Melati,Flour,3.24
+2025-06-01,Resto Melati,Fresh noodles,29
+2025-06-01,Resto Melati,Garlic,0.73
+2025-06-01,Resto Melati,Lettuce,1.6
+2025-06-01,Resto Melati,Lunch box,58
+2025-06-01,Resto Melati,Milk,4.47
+2025-06-01,Resto Melati,Plastic cup,42
+2025-06-01,Resto Melati,Rice,10.64
+2025-06-01,Resto Melati,Soy sauce,0.78
+2025-06-01,Resto Melati,Sugar,1.77
+2025-06-01,Resto Melati,Tea leaves,2
+2025-06-01,Resto Melati,Tomato,2.29
+2025-06-02,Kios Dahlia,Chicken thigh,3.64
+2025-06-02,Kios Dahlia,Chili,0.65
+2025-06-02,Kios Dahlia,Cooking oil,2.15
+2025-06-02,Kios Dahlia,Flour,0.83
+2025-06-02,Kios Dahlia,Fresh noodles,10
+2025-06-02,Kios Dahlia,Garlic,0.36
+2025-06-02,Kios Dahlia,Lettuce,0.47
+2025-06-02,Kios Dahlia,Lunch box,49
+2025-06-02,Kios Dahlia,Meatballs,102
+2025-06-02,Kios Dahlia,Plastic cup,27
+2025-06-02,Kios Dahlia,Rice,7.7
+2025-06-02,Kios Dahlia,Soy sauce,0.6
+2025-06-02,Kios Dahlia,Sugar,1.37
+2025-06-02,Kios Dahlia,Tea leaves,1
+2025-06-02,Kios Dahlia,Tomato,1.08
+2025-06-02,Resto Melati,Beef slices,2.08
+2025-06-02,Resto Melati,Chicken thigh,8.0
+2025-06-02,Resto Melati,Chili,0.48
+2025-06-02,Resto Melati,Coffee beans,0.26
+2025-06-02,Resto Melati,Cooking oil,3.47
+2025-06-02,Resto Melati,Flour,1.73
+2025-06-02,Resto Melati,Fresh noodles,27
+2025-06-02,Resto Melati,Garlic,0.45
+2025-06-02,Resto Melati,Lettuce,0.8
+2025-06-02,Resto Melati,Lunch box,38
+2025-06-02,Resto Melati,Milk,4.12
+2025-06-02,Resto Melati,Plastic cup,34
+2025-06-02,Resto Melati,Rice,9.68
+2025-06-02,Resto Melati,Soy sauce,0.58
+2025-06-02,Resto Melati,Sugar,1.34
+2025-06-02,Resto Melati,Tea leaves,1
+2025-06-02,Resto Melati,Tomato,1.28
+2025-06-03,Kios Dahlia,Chicken thigh,5.23
+2025-06-03,Kios Dahlia,Chili,0.39
+2025-06-03,Kios Dahlia,Cooking oil,2.65
+2025-06-03,Kios Dahlia,Flour,1.25
+2025-06-03,Kios Dahlia,Fresh noodles,11
+2025-06-03,Kios Dahlia,Garlic,0.5
+2025-06-03,Kios Dahlia,Lettuce,0.47
+2025-06-03,Kios Dahlia,Lunch box,67
+2025-06-03,Kios Dahlia,Meatballs,77
+2025-06-03,Kios Dahlia,Plastic cup,27
+2025-06-03,Kios Dahlia,Rice,10.72
+2025-06-03,Kios Dahlia,Soy sauce,0.49
+2025-06-03,Kios Dahlia,Sugar,1.65
+2025-06-03,Kios Dahlia,Tea leaves,2
+2025-06-03,Kios Dahlia,Tomato,1.09
+2025-06-03,Resto Melati,Beef slices,2.34
+2025-06-03,Resto Melati,Chicken thigh,6.13
+2025-06-03,Resto Melati,Chili,0.63
+2025-06-03,Resto Melati,Coffee beans,0.26
+2025-06-03,Resto Melati,Cooking oil,2.55
+2025-06-03,Resto Melati,Flour,1.58
+2025-06-03,Resto Melati,Fresh noodles,20
+2025-06-03,Resto Melati,Garlic,0.55
+2025-06-03,Resto Melati,Lettuce,0.95
+2025-06-03,Resto Melati,Lunch box,30
+2025-06-03,Resto Melati,Milk,2.87
+2025-06-03,Resto Melati,Plastic cup,26
+2025-06-03,Resto Melati,Rice,6.53
+2025-06-03,Resto Melati,Soy sauce,0.64
+2025-06-03,Resto Melati,Sugar,1.62
+2025-06-03,Resto Melati,Tea leaves,1
+2025-06-03,Resto Melati,Tomato,1.27
+2025-06-04,Kios Dahlia,Chicken thigh,4.76
+2025-06-04,Kios Dahlia,Chili,0.56
+2025-06-04,Kios Dahlia,Cooking oil,1.89
+2025-06-04,Kios Dahlia,Flour,1.09
+2025-06-04,Kios Dahlia,Fresh noodles,20
+2025-06-04,Kios Dahlia,Garlic,0.43
+2025-06-04,Kios Dahlia,Lettuce,0.32
+2025-06-04,Kios Dahlia,Lunch box,55
+2025-06-04,Kios Dahlia,Meatballs,68
+2025-06-04,Kios Dahlia,Plastic cup,30
+2025-06-04,Kios Dahlia,Rice,7.18
+2025-06-04,Kios Dahlia,Soy sauce,0.56
+2025-06-04,Kios Dahlia,Sugar,1.06
+2025-06-04,Kios Dahlia,Tea leaves,1
+2025-06-04,Kios Dahlia,Tomato,0.88
+2025-06-04,Resto Melati,Beef slices,1.97
+2025-06-04,Resto Melati,Chicken thigh,8.96
+2025-06-04,Resto Melati,Chili,0.52
+2025-06-04,Resto Melati,Coffee beans,0.36
+2025-06-04,Resto Melati,Cooking oil,2.1
+2025-06-04,Resto Melati,Flour,1.47
+2025-06-04,Resto Melati,Fresh noodles,21
+2025-06-04,Resto Melati,Garlic,0.72
+2025-06-04,Resto Melati,Lettuce,1.43
+2025-06-04,Resto Melati,Lunch box,33
+2025-06-04,Resto Melati,Milk,3.67
+2025-06-04,Resto Melati,Plastic cup,29
+2025-06-04,Resto Melati,Rice,10.01
+2025-06-04,Resto Melati,Soy sauce,0.64
+2025-06-04,Resto Melati,Sugar,1.54
+2025-06-04,Resto Melati,Tea leaves,1
+2025-06-04,Resto Melati,Tomato,1.63
+2025-06-05,Kios Dahlia,Chicken thigh,3.68
+2025-06-05,Kios Dahlia,Chili,0.46
+2025-06-05,Kios Dahlia,Cooking oil,1.76
+2025-06-05,Kios Dahlia,Flour,1.42
+2025-06-05,Kios Dahlia,Fresh noodles,20
+2025-06-05,Kios Dahlia,Garlic,0.36
+2025-06-05,Kios Dahlia,Lettuce,0.51
+2025-06-05,Kios Dahlia,Lunch box,57
+2025-06-05,Kios Dahlia,Meatballs,56
+2025-06-05,Kios Dahlia,Plastic cup,30
+2025-06-05,Kios Dahlia,Rice,8.36
+2025-06-05,Kios Dahlia,Soy sauce,0.49
+2025-06-05,Kios Dahlia,Sugar,1.38
+2025-06-05,Kios Dahlia,Tea leaves,1
+2025-06-05,Kios Dahlia,Tomato,0.96
+2025-06-05,Resto Melati,Beef slices,2.28
+2025-06-05,Resto Melati,Chicken thigh,6.97
+2025-06-05,Resto Melati,Chili,0.54
+2025-06-05,Resto Melati,Coffee beans,0.53
+2025-06-05,Resto Melati,Cooking oil,3.58
+2025-06-05,Resto Melati,Flour,1.8
+2025-06-05,Resto Melati,Fresh noodles,17
+2025-06-05,Resto Melati,Garlic,0.86
+2025-06-05,Resto Melati,Lettuce,0.9
+2025-06-05,Resto Melati,Lunch box,40
+2025-06-05,Resto Melati,Milk,4.34
+2025-06-05,Resto Melati,Plastic cup,34
+2025-06-05,Resto Melati,Rice,10.07
+2025-06-05,Resto Melati,Soy sauce,0.46
+2025-06-05,Resto Melati,Sugar,1.87
+2025-06-05,Resto Melati,Tea leaves,2
+2025-06-05,Resto Melati,Tomato,2.41
+2025-06-06,Kios Dahlia,Chicken thigh,4.46
+2025-06-06,Kios Dahlia,Chili,0.48
+2025-06-06,Kios Dahlia,Cooking oil,2.25
+2025-06-06,Kios Dahlia,Flour,1.03
+2025-06-06,Kios Dahlia,Fresh noodles,13
+2025-06-06,Kios Dahlia,Garlic,0.48
+2025-06-06,Kios Dahlia,Lettuce,0.42
+2025-06-06,Kios Dahlia,Lunch box,58
+2025-06-06,Kios Dahlia,Meatballs,66
+2025-06-06,Kios Dahlia,Plastic cup,27
+2025-06-06,Kios Dahlia,Rice,9.89
+2025-06-06,Kios Dahlia,Soy sauce,0.45
+2025-06-06,Kios Dahlia,Sugar,1.08
+2025-06-06,Kios Dahlia,Tea leaves,2
+2025-06-06,Kios Dahlia,Tomato,0.88
+2025-06-06,Resto Melati,Beef slices,2.97
+2025-06-06,Resto Melati,Chicken thigh,5.7
+2025-06-06,Resto Melati,Chili,0.69
+2025-06-06,Resto Melati,Coffee beans,0.32
+2025-06-06,Resto Melati,Cooking oil,2.71
+2025-06-06,Resto Melati,Flour,1.86
+2025-06-06,Resto Melati,Fresh noodles,25
+2025-06-06,Resto Melati,Garlic,0.75
+2025-06-06,Resto Melati,Lettuce,1.43
+2025-06-06,Resto Melati,Lunch box,52
+2025-06-06,Resto Melati,Milk,3.75
+2025-06-06,Resto Melati,Plastic cup,35
+2025-06-06,Resto Melati,Rice,11.33
+2025-06-06,Resto Melati,Soy sauce,0.8
+2025-06-06,Resto Melati,Sugar,1.36
+2025-06-06,Resto Melati,Tea leaves,1
+2025-06-06,Resto Melati,Tomato,2.4
+2025-06-07,Kios Dahlia,Chicken thigh,4.18
+2025-06-07,Kios Dahlia,Chili,0.37
+2025-06-07,Kios Dahlia,Cooking oil,1.68
+2025-06-07,Kios Dahlia,Flour,0.91
+2025-06-07,Kios Dahlia,Fresh noodles,11
+2025-06-07,Kios Dahlia,Garlic,0.31
+2025-06-07,Kios Dahlia,Lettuce,0.31
+2025-06-07,Kios Dahlia,Lunch box,45
+2025-06-07,Kios Dahlia,Meatballs,54
+2025-06-07,Kios Dahlia,Plastic cup,21
+2025-06-07,Kios Dahlia,Rice,7.71
+2025-06-07,Kios Dahlia,Soy sauce,0.5
+2025-06-07,Kios Dahlia,Sugar,1.13
+2025-06-07,Kios Dahlia,Tea leaves,1
+2025-06-07,Kios Dahlia,Tomato,0.72
+2025-06-07,Resto Melati,Beef slices,2.83
+2025-06-07,Resto Melati,Chicken thigh,12.82
+2025-06-07,Resto Melati,Chili,0.65
+2025-06-07,Resto Melati,Coffee beans,0.66
+2025-06-07,Resto Melati,Cooking oil,3.73
+2025-06-07,Resto Melati,Flour,2.23
+2025-06-07,Resto Melati,Fresh noodles,32
+2025-06-07,Resto Melati,Garlic,0.57
+2025-06-07,Resto Melati,Lettuce,2.12
+2025-06-07,Resto Melati,Lunch box,34
+2025-06-07,Resto Melati,Milk,5.05
+2025-06-07,Resto Melati,Plastic cup,39
+2025-06-07,Resto Melati,Rice,15.18
+2025-06-07,Resto Melati,Soy sauce,0.96
+2025-06-07,Resto Melati,Sugar,1.95
+2025-06-07,Resto Melati,Tea leaves,2
+2025-06-07,Resto Melati,Tomato,2.09
+2025-06-08,Kios Dahlia,Chicken thigh,3.86
+2025-06-08,Kios Dahlia,Chili,0.33
+2025-06-08,Kios Dahlia,Cooking oil,1.28
+2025-06-08,Kios Dahlia,Flour,0.65
+2025-06-08,Kios Dahlia,Fresh noodles,11
+2025-06-08,Kios Dahlia,Garlic,0.35
+2025-06-08,Kios Dahlia,Lettuce,0.37
+2025-06-08,Kios Dahlia,Lunch box,33
+2025-06-08,Kios Dahlia,Meatballs,58
+2025-06-08,Kios Dahlia,Plastic cup,19
+2025-06-08,Kios Dahlia,Rice,6.4
+2025-06-08,Kios Dahlia,Soy sauce,0.44
+2025-06-08,Kios Dahlia,Sugar,1.2
+2025-06-08,Kios Dahlia,Tea leaves,1
+2025-06-08,Kios Dahlia,Tomato,0.53
+2025-06-08,Resto Melati,Beef slices,3.31
+2025-06-08,Resto Melati,Chicken thigh,8.1
+2025-06-08,Resto Melati,Chili,0.72
+2025-06-08,Resto Melati,Coffee beans,0.37
+2025-06-08,Resto Melati,Cooking oil,4.25
+2025-06-08,Resto Melati,Flour,2.2
+2025-06-08,Resto Melati,Fresh noodles,27
+2025-06-08,Resto Melati,Garlic,0.65
+2025-06-08,Resto Melati,Lettuce,1.86
+2025-06-08,Resto Melati,Lunch box,53
+2025-06-08,Resto Melati,Milk,6.62
+2025-06-08,Resto Melati,Plastic cup,37
+2025-06-08,Resto Melati,Rice,16.28
+2025-06-08,Resto Melati,Soy sauce,0.73
+2025-06-08,Resto Melati,Sugar,2.23
+2025-06-08,Resto Melati,Tea leaves,2
+2025-06-08,Resto Melati,Tomato,3.21
+2025-06-09,Kios Dahlia,Chicken thigh,4.6
+2025-06-09,Kios Dahlia,Chili,0.68
+2025-06-09,Kios Dahlia,Cooking oil,2.9
+2025-06-09,Kios Dahlia,Flour,0.96
+2025-06-09,Kios Dahlia,Fresh noodles,14
+2025-06-09,Kios Dahlia,Garlic,0.41
+2025-06-09,Kios Dahlia,Lettuce,0.35
+2025-06-09,Kios Dahlia,Lunch box,51
+2025-06-09,Kios Dahlia,Meatballs,75
+2025-06-09,Kios Dahlia,Plastic cup,21
+2025-06-09,Kios Dahlia,Rice,10.35
+2025-06-09,Kios Dahlia,Soy sauce,0.56
+2025-06-09,Kios Dahlia,Sugar,1.26
+2025-06-09,Kios Dahlia,Tea leaves,1
+2025-06-09,Kios Dahlia,Tomato,0.77
+2025-06-09,Resto Melati,Beef slices,2.04
+2025-06-09,Resto Melati,Chicken thigh,7.14
+2025-06-09,Resto Melati,Chili,0.48
+2025-06-09,Resto Melati,Coffee beans,0.4
+2025-06-09,Resto Melati,Cooking oil,3.63
+2025-06-09,Resto Melati,Flour,2.51
+2025-06-09,Resto Melati,Fresh noodles,20
+2025-06-09,Resto Melati,Garlic,0.66
+2025-06-09,Resto Melati,Lettuce,0.92
+2025-06-09,Resto Melati,Lunch box,35
+2025-06-09,Resto Melati,Milk,3.71
+2025-06-09,Resto Melati,Plastic cup,24
+2025-06-09,Resto Melati,Rice,10.02
+2025-06-09,Resto Melati,Soy sauce,0.46
+2025-06-09,Resto Melati,Sugar,1.98
+2025-06-09,Resto Melati,Tea leaves,1
+2025-06-09,Resto Melati,Tomato,1.49
+2025-06-10,Kios Dahlia,Chicken thigh,5.22
+2025-06-10,Kios Dahlia,Chili,0.67
+2025-06-10,Kios Dahlia,Cooking oil,2.41
+2025-06-10,Kios Dahlia,Flour,2.08
+2025-06-10,Kios Dahlia,Fresh noodles,19
+2025-06-10,Kios Dahlia,Garlic,0.34
+2025-06-10,Kios Dahlia,Lettuce,0.53
+2025-06-10,Kios Dahlia,Lunch box,55
+2025-06-10,Kios Dahlia,Meatballs,82
+2025-06-10,Kios Dahlia,Plastic cup,26
+2025-06-10,Kios Dahlia,Rice,6.87
+2025-06-10,Kios Dahlia,Soy sauce,0.45
+2025-06-10,Kios Dahlia,Sugar,0.99
+2025-06-10,Kios Dahlia,Tea leaves,2
+2025-06-10,Kios Dahlia,Tomato,1.14
+2025-06-10,Resto Melati,Beef slices,2.87
+2025-06-10,Resto Melati,Chicken thigh,7.78
+2025-06-10,Resto Melati,Chili,0.58
+2025-06-10,Resto Melati,Coffee beans,0.3
+2025-06-10,Resto Melati,Cooking oil,3.08
+2025-06-10,Resto Melati,Flour,1.43
+2025-06-10,Resto Melati,Fresh noodles,17
+2025-06-10,Resto Melati,Garlic,0.73
+2025-06-10,Resto Melati,Lettuce,1.7
+2025-06-10,Resto Melati,Lunch box,30
+2025-06-10,Resto Melati,Milk,3.68
+2025-06-10,Resto Melati,Plastic cup,20
+2025-06-10,Resto Melati,Rice,8.29
+2025-06-10,Resto Melati,Soy sauce,0.67
+2025-06-10,Resto Melati,Sugar,1.5
+2025-06-10,Resto Melati,Tea leaves,1
+2025-06-10,Resto Melati,Tomato,1.86
+2025-06-11,Kios Dahlia,Chicken thigh,5.03
+2025-06-11,Kios Dahlia,Chili,0.55
+2025-06-11,Kios Dahlia,Cooking oil,2.31
+2025-06-11,Kios Dahlia,Flour,1.06
+2025-06-11,Kios Dahlia,Fresh noodles,17
+2025-06-11,Kios Dahlia,Garlic,0.43
+2025-06-11,Kios Dahlia,Lettuce,0.44
+2025-06-11,Kios Dahlia,Lunch box,59
+2025-06-11,Kios Dahlia,Meatballs,74
+2025-06-11,Kios Dahlia,Plastic cup,22
+2025-06-11,Kios Dahlia,Rice,9.44
+2025-06-11,Kios Dahlia,Soy sauce,0.48
+2025-06-11,Kios Dahlia,Sugar,0.87
+2025-06-11,Kios Dahlia,Tea leaves,2
+2025-06-11,Kios Dahlia,Tomato,0.77
+2025-06-11,Resto Melati,Beef slices,2.33
+2025-06-11,Resto Melati,Chicken thigh,7.54
+2025-06-11,Resto Melati,Chili,0.59
+2025-06-11,Resto Melati,Coffee beans,0.35
+2025-06-11,Resto Melati,Cooking oil,3.3
+2025-06-11,Resto Melati,Flour,1.6
+2025-06-11,Resto Melati,Fresh noodles,20
+2025-06-11,Resto Melati,Garlic,0.7
+2025-06-11,Resto Melati,Lettuce,1.13
+2025-06-11,Resto Melati,Lunch box,38
+2025-06-11,Resto Melati,Milk,2.37
+2025-06-11,Resto Melati,Plastic cup,22
+2025-06-11,Resto Melati,Rice,9.18
+2025-06-11,Resto Melati,Soy sauce,0.74
+2025-06-11,Resto Melati,Sugar,1.94
+2025-06-11,Resto Melati,Tea leaves,1
+2025-06-11,Resto Melati,Tomato,2.04
+2025-06-12,Kios Dahlia,Chicken thigh,4.32
+2025-06-12,Kios Dahlia,Chili,0.49
+2025-06-12,Kios Dahlia,Cooking oil,2.52
+2025-06-12,Kios Dahlia,Flour,0.93
+2025-06-12,Kios Dahlia,Fresh noodles,17
+2025-06-12,Kios Dahlia,Garlic,0.4
+2025-06-12,Kios Dahlia,Lettuce,0.4
+2025-06-12,Kios Dahlia,Lunch box,41
+2025-06-12,Kios Dahlia,Meatballs,100
+2025-06-12,Kios Dahlia,Plastic cup,24
+2025-06-12,Kios Dahlia,Rice,11.03
+2025-06-12,Kios Dahlia,Soy sauce,0.6
+2025-06-12,Kios Dahlia,Sugar,1.23
+2025-06-12,Kios Dahlia,Tea leaves,2
+2025-06-12,Kios Dahlia,Tomato,0.77
+2025-06-12,Resto Melati,Beef slices,3.25
+2025-06-12,Resto Melati,Chicken thigh,8.11
+2025-06-12,Resto Melati,Chili,0.64
+2025-06-12,Resto Melati,Coffee beans,0.43
+2025-06-12,Resto Melati,Cooking oil,3.12
+2025-06-12,Resto Melati,Flour,1.7
+2025-06-12,Resto Melati,Fresh noodles,21
+2025-06-12,Resto Melati,Garlic,0.48
+2025-06-12,Resto Melati,Lettuce,1.53
+2025-06-12,Resto Melati,Lunch box,30
+2025-06-12,Resto Melati,Milk,4.05
+2025-06-12,Resto Melati,Plastic cup,34
+2025-06-12,Resto Melati,Rice,10.44
+2025-06-12,Resto Melati,Soy sauce,0.55
+2025-06-12,Resto Melati,Sugar,2.27
+2025-06-12,Resto Melati,Tea leaves,2
+2025-06-12,Resto Melati,Tomato,1.7
+2025-06-13,Kios Dahlia,Chicken thigh,2.7
+2025-06-13,Kios Dahlia,Chili,0.58
+2025-06-13,Kios Dahlia,Cooking oil,2.17
+2025-06-13,Kios Dahlia,Flour,1.21
+2025-06-13,Kios Dahlia,Fresh noodles,17
+2025-06-13,Kios Dahlia,Garlic,0.48
+2025-06-13,Kios Dahlia,Lettuce,0.48
+2025-06-13,Kios Dahlia,Lunch box,44
+2025-06-13,Kios Dahlia,Meatballs,67
+2025-06-13,Kios Dahlia,Plastic cup,31
+2025-06-13,Kios Dahlia,Rice,6.92
+2025-06-13,Kios Dahlia,Soy sauce,0.49
+2025-06-13,Kios Dahlia,Sugar,1.11
+2025-06-13,Kios Dahlia,Tea leaves,1
+2025-06-13,Kios Dahlia,Tomato,0.88
+2025-06-13,Resto Melati,Beef slices,2.97
+2025-06-13,Resto Melati,Chicken thigh,10.99
+2025-06-13,Resto Melati,Chili,0.67
+2025-06-13,Resto Melati,Coffee beans,0.39
+2025-06-13,Resto Melati,Cooking oil,3.42
+2025-06-13,Resto Melati,Flour,1.51
+2025-06-13,Resto Melati,Fresh noodles,25
+2025-06-13,Resto Melati,Garlic,0.48
+2025-06-13,Resto Melati,Lettuce,1.7
+2025-06-13,Resto Melati,Lunch box,28
+2025-06-13,Resto Melati,Milk,3.6
+2025-06-13,Resto Melati,Plastic cup,30
+2025-06-13,Resto Melati,Rice,10.03
+2025-06-13,Resto Melati,Soy sauce,0.84
+2025-06-13,Resto Melati,Sugar,1.74
+2025-06-13,Resto Melati,Tea leaves,2
+2025-06-13,Resto Melati,Tomato,1.34
+2025-06-14,Kios Dahlia,Chicken thigh,2.84
+2025-06-14,Kios Dahlia,Chili,0.44
+2025-06-14,Kios Dahlia,Cooking oil,1.98
+2025-06-14,Kios Dahlia,Flour,1.33
+2025-06-14,Kios Dahlia,Fresh noodles,9
+2025-06-14,Kios Dahlia,Garlic,0.29
+2025-06-14,Kios Dahlia,Lettuce,0.35
+2025-06-14,Kios Dahlia,Lunch box,33
+2025-06-14,Kios Dahlia,Meatballs,80
+2025-06-14,Kios Dahlia,Plastic cup,19
+2025-06-14,Kios Dahlia,Rice,7.63
+2025-06-14,Kios Dahlia,Soy sauce,0.42
+2025-06-14,Kios Dahlia,Sugar,1.04
+2025-06-14,Kios Dahlia,Tea leaves,1
+2025-06-14,Kios Dahlia,Tomato,0.59
+2025-06-14,Resto Melati,Beef slices,3.09
+2025-06-14,Resto Melati,Chicken thigh,10.24
+2025-06-14,Resto Melati,Chili,0.77
+2025-06-14,Resto Melati,Coffee beans,0.42
+2025-06-14,Resto Melati,Cooking oil,3.84
+2025-06-14,Resto Melati,Flour,2.77
+2025-06-14,Resto Melati,Fresh noodles,35
+2025-06-14,Resto Melati,Garlic,0.97
+2025-06-14,Resto Melati,Lettuce,1.58
+2025-06-14,Resto Melati,Lunch box,30
+2025-06-14,Resto Melati,Milk,5.71
+2025-06-14,Resto Melati,Plastic cup,43
+2025-06-14,Resto Melati,Rice,13.19
+2025-06-14,Resto Melati,Soy sauce,0.89
+2025-06-14,Resto Melati,Sugar,2.75
+2025-06-14,Resto Melati,Tea leaves,3
+2025-06-14,Resto Melati,Tomato,1.93
+2025-06-15,Kios Dahlia,Chicken thigh,4.05
+2025-06-15,Kios Dahlia,Chili,0.45
+2025-06-15,Kios Dahlia,Cooking oil,1.93
+2025-06-15,Kios Dahlia,Flour,1.14
+2025-06-15,Kios Dahlia,Fresh noodles,13
+2025-06-15,Kios Dahlia,Garlic,0.32
+2025-06-15,Kios Dahlia,Lettuce,0.29
+2025-06-15,Kios Dahlia,Lunch box,34
+2025-06-15,Kios Dahlia,Meatballs,54
+2025-06-15,Kios Dahlia,Plastic cup,30
+2025-06-15,Kios Dahlia,Rice,5.8
+2025-06-15,Kios Dahlia,Soy sauce,0.47
+2025-06-15,Kios Dahlia,Sugar,1.04
+2025-06-15,Kios Dahlia,Tea leaves,1
+2025-06-15,Kios Dahlia,Tomato,0.64
+2025-06-15,Resto Melati,Beef slices,3.58
+2025-06-15,Resto Melati,Chicken thigh,8.51
+2025-06-15,Resto Melati,Chili,0.75
+2025-06-15,Resto Melati,Coffee beans,0.58
+2025-06-15,Resto Melati,Cooking oil,3.97
+2025-06-15,Resto Melati,Flour,3.03
+2025-06-15,Resto Melati,Fresh noodles,31
+2025-06-15,Resto Melati,Garlic,0.74
+2025-06-15,Resto Melati,Lettuce,1.81
+2025-06-15,Resto Melati,Lunch box,62
+2025-06-15,Resto Melati,Milk,4.62
+2025-06-15,Resto Melati,Plastic cup,38
+2025-06-15,Resto Melati,Rice,14.11
+2025-06-15,Resto Melati,Soy sauce,0.75
+2025-06-15,Resto Melati,Sugar,2.49
+2025-06-15,Resto Melati,Tea leaves,2
+2025-06-15,Resto Melati,Tomato,2.53
+2025-06-16,Kios Dahlia,Chicken thigh,3.76
+2025-06-16,Kios Dahlia,Chili,0.65
+2025-06-16,Kios Dahlia,Cooking oil,1.96
+2025-06-16,Kios Dahlia,Flour,1.48
+2025-06-16,Kios Dahlia,Fresh noodles,14
+2025-06-16,Kios Dahlia,Garlic,0.43
+2025-06-16,Kios Dahlia,Lettuce,0.46
+2025-06-16,Kios Dahlia,Lunch box,59
+2025-06-16,Kios Dahlia,Meatballs,67
+2025-06-16,Kios Dahlia,Plastic cup,38
+2025-06-16,Kios Dahlia,Rice,7.15
+2025-06-16,Kios Dahlia,Soy sauce,0.44
+2025-06-16,Kios Dahlia,Sugar,1.4
+2025-06-16,Kios Dahlia,Tea leaves,2
+2025-06-16,Kios Dahlia,Tomato,0.72
+2025-06-16,Resto Melati,Beef slices,2.76
+2025-06-16,Resto Melati,Chicken thigh,7.76
+2025-06-16,Resto Melati,Chili,0.6
+2025-06-16,Resto Melati,Coffee beans,0.37
+2025-06-16,Resto Melati,Cooking oil,2.36
+2025-06-16,Resto Melati,Flour,1.58
+2025-06-16,Resto Melati,Fresh noodles,24
+2025-06-16,Resto Melati,Garlic,0.62
+2025-06-16,Resto Melati,Lettuce,0.6
+2025-06-16,Resto Melati,Lunch box,30
+2025-06-16,Resto Melati,Milk,3.66
+2025-06-16,Resto Melati,Plastic cup,22
+2025-06-16,Resto Melati,Rice,10.0
+2025-06-16,Resto Melati,Soy sauce,0.44
+2025-06-16,Resto Melati,Sugar,1.5
+2025-06-16,Resto Melati,Tea leaves,1
+2025-06-16,Resto Melati,Tomato,1.11
+2025-06-17,Kios Dahlia,Chicken thigh,4.27
+2025-06-17,Kios Dahlia,Chili,0.52
+2025-06-17,Kios Dahlia,Cooking oil,2.29
+2025-06-17,Kios Dahlia,Flour,1.28
+2025-06-17,Kios Dahlia,Fresh noodles,19
+2025-06-17,Kios Dahlia,Garlic,0.53
+2025-06-17,Kios Dahlia,Lettuce,0.44
+2025-06-17,Kios Dahlia,Lunch box,57
+2025-06-17,Kios Dahlia,Meatballs,91
+2025-06-17,Kios Dahlia,Plastic cup,33
+2025-06-17,Kios Dahlia,Rice,6.84
+2025-06-17,Kios Dahlia,Soy sauce,0.5
+2025-06-17,Kios Dahlia,Sugar,1.32
+2025-06-17,Kios Dahlia,Tea leaves,2
+2025-06-17,Kios Dahlia,Tomato,1.04
+2025-06-17,Resto Melati,Beef slices,2.91
+2025-06-17,Resto Melati,Chicken thigh,7.48
+2025-06-17,Resto Melati,Chili,0.43
+2025-06-17,Resto Melati,Coffee beans,0.3
+2025-06-17,Resto Melati,Cooking oil,2.91
+2025-06-17,Resto Melati,Flour,1.78
+2025-06-17,Resto Melati,Fresh noodles,25
+2025-06-17,Resto Melati,Garlic,0.4
+2025-06-17,Resto Melati,Lettuce,1.23
+2025-06-17,Resto Melati,Lunch box,31
+2025-06-17,Resto Melati,Milk,4.44
+2025-06-17,Resto Melati,Plastic cup,20
+2025-06-17,Resto Melati,Rice,13.06
+2025-06-17,Resto Melati,Soy sauce,0.79
+2025-06-17,Resto Melati,Sugar,1.9
+2025-06-17,Resto Melati,Tea leaves,2
+2025-06-17,Resto Melati,Tomato,1.29
+2025-06-18,Kios Dahlia,Chicken thigh,4.1
+2025-06-18,Kios Dahlia,Chili,0.56
+2025-06-18,Kios Dahlia,Cooking oil,1.68
+2025-06-18,Kios Dahlia,Flour,0.8
+2025-06-18,Kios Dahlia,Fresh noodles,19
+2025-06-18,Kios Dahlia,Garlic,0.38
+2025-06-18,Kios Dahlia,Lettuce,0.3
+2025-06-18,Kios Dahlia,Lunch box,60
+2025-06-18,Kios Dahlia,Meatballs,73
+2025-06-18,Kios Dahlia,Plastic cup,22
+2025-06-18,Kios Dahlia,Rice,8.56
+2025-06-18,Kios Dahlia,Soy sauce,0.63
+2025-06-18,Kios Dahlia,Sugar,1.13
+2025-06-18,Kios Dahlia,Tea leaves,1
+2025-06-18,Kios Dahlia,Tomato,0.91
+2025-06-18,Resto Melati,Beef slices,2.99
+2025-06-18,Resto Melati,Chicken thigh,7.65
+2025-06-18,Resto Melati,Chili,0.43
+2025-06-18,Resto Melati,Coffee beans,0.36
+2025-06-18,Resto Melati,Cooking oil,3.53
+2025-06-18,Resto Melati,Flour,1.43
+2025-06-18,Resto Melati,Fresh noodles,20
+2025-06-18,Resto Melati,Garlic,0.81
+2025-06-18,Resto Melati,Lettuce,1.3
+2025-06-18,Resto Melati,Lunch box,34
+2025-06-18,Resto Melati,Milk,3.72
+2025-06-18,Resto Melati,Plastic cup,29
+2025-06-18,Resto Melati,Rice,7.15
+2025-06-18,Resto Melati,Soy sauce,0.68
+2025-06-18,Resto Melati,Sugar,2.08
+2025-06-18,Resto Melati,Tea leaves,1
+2025-06-18,Resto Melati,Tomato,1.93
+2025-06-19,Kios Dahlia,Chicken thigh,3.73
+2025-06-19,Kios Dahlia,Chili,0.66
+2025-06-19,Kios Dahlia,Cooking oil,1.93
+2025-06-19,Kios Dahlia,Flour,1.28
+2025-06-19,Kios Dahlia,Fresh noodles,18
+2025-06-19,Kios Dahlia,Garlic,0.46
+2025-06-19,Kios Dahlia,Lettuce,0.4
+2025-06-19,Kios Dahlia,Lunch box,69
+2025-06-19,Kios Dahlia,Meatballs,81
+2025-06-19,Kios Dahlia,Plastic cup,35
+2025-06-19,Kios Dahlia,Rice,6.9
+2025-06-19,Kios Dahlia,Soy sauce,0.38
+2025-06-19,Kios Dahlia,Sugar,0.98
+2025-06-19,Kios Dahlia,Tea leaves,1
+2025-06-19,Kios Dahlia,Tomato,1.21
+2025-06-19,Resto Melati,Beef slices,2.86
+2025-06-19,Resto Melati,Chicken thigh,8.53
+2025-06-19,Resto Melati,Chili,0.57
+2025-06-19,Resto Melati,Coffee beans,0.5
+2025-06-19,Resto Melati,Cooking oil,3.11
+2025-06-19,Resto Melati,Flour,2.86
+2025-06-19,Resto Melati,Fresh noodles,28
+2025-06-19,Resto Melati,Garlic,0.62
+2025-06-19,Resto Melati,Lettuce,1.22
+2025-06-19,Resto Melati,Lunch box,33
+2025-06-19,Resto Melati,Milk,3.69
+2025-06-19,Resto Melati,Plastic cup,27
+2025-06-19,Resto Melati,Rice,10.64
+2025-06-19,Resto Melati,Soy sauce,0.73
+2025-06-19,Resto Melati,Sugar,2.09
+2025-06-19,Resto Melati,Tea leaves,2
+2025-06-19,Resto Melati,Tomato,1.8
+2025-06-20,Kios Dahlia,Chicken thigh,5.16
+2025-06-20,Kios Dahlia,Chili,0.57
+2025-06-20,Kios Dahlia,Cooking oil,1.97
+2025-06-20,Kios Dahlia,Flour,1.48
+2025-06-20,Kios Dahlia,Fresh noodles,14
+2025-06-20,Kios Dahlia,Garlic,0.47
+2025-06-20,Kios Dahlia,Lettuce,0.38
+2025-06-20,Kios Dahlia,Lunch box,40
+2025-06-20,Kios Dahlia,Meatballs,78
+2025-06-20,Kios Dahlia,Plastic cup,31
+2025-06-20,Kios Dahlia,Rice,9.27
+2025-06-20,Kios Dahlia,Soy sauce,0.46
+2025-06-20,Kios Dahlia,Sugar,0.9
+2025-06-20,Kios Dahlia,Tea leaves,1
+2025-06-20,Kios Dahlia,Tomato,0.94
+2025-06-20,Resto Melati,Beef slices,2.14
+2025-06-20,Resto Melati,Chicken thigh,8.29
+2025-06-20,Resto Melati,Chili,0.64
+2025-06-20,Resto Melati,Coffee beans,0.39
+2025-06-20,Resto Melati,Cooking oil,3.26
+2025-06-20,Resto Melati,Flour,2.56
+2025-06-20,Resto Melati,Fresh noodles,25
+2025-06-20,Resto Melati,Garlic,0.61
+2025-06-20,Resto Melati,Lettuce,1.47
+2025-06-20,Resto Melati,Lunch box,32
+2025-06-20,Resto Melati,Milk,6.13
+2025-06-20,Resto Melati,Plastic cup,23
+2025-06-20,Resto Melati,Rice,13.63
+2025-06-20,Resto Melati,Soy sauce,0.78
+2025-06-20,Resto Melati,Sugar,1.65
+2025-06-20,Resto Melati,Tea leaves,1
+2025-06-20,Resto Melati,Tomato,1.65
+2025-06-21,Kios Dahlia,Chicken thigh,3.09
+2025-06-21,Kios Dahlia,Chili,0.37
+2025-06-21,Kios Dahlia,Cooking oil,1.97
+2025-06-21,Kios Dahlia,Flour,0.78
+2025-06-21,Kios Dahlia,Fresh noodles,10
+2025-06-21,Kios Dahlia,Garlic,0.36
+2025-06-21,Kios Dahlia,Lettuce,0.44
+2025-06-21,Kios Dahlia,Lunch box,41
+2025-06-21,Kios Dahlia,Meatballs,58
+2025-06-21,Kios Dahlia,Plastic cup,13
+2025-06-21,Kios Dahlia,Rice,6.22
+2025-06-21,Kios Dahlia,Soy sauce,0.35
+2025-06-21,Kios Dahlia,Sugar,1.39
+2025-06-21,Kios Dahlia,Tea leaves,1
+2025-06-21,Kios Dahlia,Tomato,0.56
+2025-06-21,Resto Melati,Beef slices,3.7
+2025-06-21,Resto Melati,Chicken thigh,7.99
+2025-06-21,Resto Melati,Chili,0.69
+2025-06-21,Resto Melati,Coffee beans,0.54
+2025-06-21,Resto Melati,Cooking oil,4.4
+2025-06-21,Resto Melati,Flour,1.65
+2025-06-21,Resto Melati,Fresh noodles,22
+2025-06-21,Resto Melati,Garlic,1.13
+2025-06-21,Resto Melati,Lettuce,2.0
+2025-06-21,Resto Melati,Lunch box,52
+2025-06-21,Resto Melati,Milk,5.88
+2025-06-21,Resto Melati,Plastic cup,41
+2025-06-21,Resto Melati,Rice,10.78
+2025-06-21,Resto Melati,Soy sauce,0.64
+2025-06-21,Resto Melati,Sugar,2.8
+2025-06-21,Resto Melati,Tea leaves,2
+2025-06-21,Resto Melati,Tomato,2.84
+2025-06-22,Kios Dahlia,Chicken thigh,4.08
+2025-06-22,Kios Dahlia,Chili,0.29
+2025-06-22,Kios Dahlia,Cooking oil,2.0
+2025-06-22,Kios Dahlia,Flour,1.22
+2025-06-22,Kios Dahlia,Fresh noodles,11
+2025-06-22,Kios Dahlia,Garlic,0.31
+2025-06-22,Kios Dahlia,Lettuce,0.37
+2025-06-22,Kios Dahlia,Lunch box,45
+2025-06-22,Kios Dahlia,Meatballs,62
+2025-06-22,Kios Dahlia,Plastic cup,23
+2025-06-22,Kios Dahlia,Rice,7.35
+2025-06-22,Kios Dahlia,Soy sauce,0.45
+2025-06-22,Kios Dahlia,Sugar,1.15
+2025-06-22,Kios Dahlia,Tea leaves,1
+2025-06-22,Kios Dahlia,Tomato,0.57
+2025-06-22,Resto Melati,Beef slices,3.01
+2025-06-22,Resto Melati,Chicken thigh,5.83
+2025-06-22,Resto Melati,Chili,0.89
+2025-06-22,Resto Melati,Coffee beans,0.52
+2025-06-22,Resto Melati,Cooking oil,3.19
+2025-06-22,Resto Melati,Flour,1.76
+2025-06-22,Resto Melati,Fresh noodles,25
+2025-06-22,Resto Melati,Garlic,1.02
+2025-06-22,Resto Melati,Lettuce,1.9
+2025-06-22,Resto Melati,Lunch box,46
+2025-06-22,Resto Melati,Milk,6.42
+2025-06-22,Resto Melati,Plastic cup,34
+2025-06-22,Resto Melati,Rice,9.05
+2025-06-22,Resto Melati,Soy sauce,0.66
+2025-06-22,Resto Melati,Sugar,2.6
+2025-06-22,Resto Melati,Tea leaves,2
+2025-06-22,Resto Melati,Tomato,2.23
+2025-06-23,Kios Dahlia,Chicken thigh,4.4
+2025-06-23,Kios Dahlia,Chili,0.45
+2025-06-23,Kios Dahlia,Cooking oil,2.22
+2025-06-23,Kios Dahlia,Flour,1.11
+2025-06-23,Kios Dahlia,Fresh noodles,14
+2025-06-23,Kios Dahlia,Garlic,0.4
+2025-06-23,Kios Dahlia,Lettuce,0.37
+2025-06-23,Kios Dahlia,Lunch box,57
+2025-06-23,Kios Dahlia,Meatballs,94
+2025-06-23,Kios Dahlia,Plastic cup,28
+2025-06-23,Kios Dahlia,Rice,7.43
+2025-06-23,Kios Dahlia,Soy sauce,0.5
+2025-06-23,Kios Dahlia,Sugar,1.38
+2025-06-23,Kios Dahlia,Tea leaves,2
+2025-06-23,Kios Dahlia,Tomato,0.35
+2025-06-23,Resto Melati,Beef slices,2.45
+2025-06-23,Resto Melati,Chicken thigh,7.81
+2025-06-23,Resto Melati,Chili,0.57
+2025-06-23,Resto Melati,Coffee beans,0.42
+2025-06-23,Resto Melati,Cooking oil,2.7
+2025-06-23,Resto Melati,Flour,1.76
+2025-06-23,Resto Melati,Fresh noodles,21
+2025-06-23,Resto Melati,Garlic,0.63
+2025-06-23,Resto Melati,Lettuce,1.07
+2025-06-23,Resto Melati,Lunch box,36
+2025-06-23,Resto Melati,Milk,3.79
+2025-06-23,Resto Melati,Plastic cup,35
+2025-06-23,Resto Melati,Rice,13.17
+2025-06-23,Resto Melati,Soy sauce,0.63
+2025-06-23,Resto Melati,Sugar,1.92
+2025-06-23,Resto Melati,Tea leaves,2
+2025-06-23,Resto Melati,Tomato,1.65
+2025-06-24,Kios Dahlia,Chicken thigh,4.08
+2025-06-24,Kios Dahlia,Chili,0.62
+2025-06-24,Kios Dahlia,Cooking oil,2.44
+2025-06-24,Kios Dahlia,Flour,1.29
+2025-06-24,Kios Dahlia,Fresh noodles,14
+2025-06-24,Kios Dahlia,Garlic,0.47
+2025-06-24,Kios Dahlia,Lettuce,0.44
+2025-06-24,Kios Dahlia,Lunch box,57
+2025-06-24,Kios Dahlia,Meatballs,76
+2025-06-24,Kios Dahlia,Plastic cup,28
+2025-06-24,Kios Dahlia,Rice,8.41
+2025-06-24,Kios Dahlia,Soy sauce,0.5
+2025-06-24,Kios Dahlia,Sugar,1.8
+2025-06-24,Kios Dahlia,Tea leaves,2
+2025-06-24,Kios Dahlia,Tomato,0.7
+2025-06-24,Resto Melati,Beef slices,2.81
+2025-06-24,Resto Melati,Chicken thigh,5.58
+2025-06-24,Resto Melati,Chili,0.64
+2025-06-24,Resto Melati,Coffee beans,0.43
+2025-06-24,Resto Melati,Cooking oil,3.92
+2025-06-24,Resto Melati,Flour,1.35
+2025-06-24,Resto Melati,Fresh noodles,15
+2025-06-24,Resto Melati,Garlic,0.39
+2025-06-24,Resto Melati,Lettuce,1.38
+2025-06-24,Resto Melati,Lunch box,25
+2025-06-24,Resto Melati,Milk,2.04
+2025-06-24,Resto Melati,Plastic cup,31
+2025-06-24,Resto Melati,Rice,11.26
+2025-06-24,Resto Melati,Soy sauce,0.76
+2025-06-24,Resto Melati,Sugar,1.27
+2025-06-24,Resto Melati,Tea leaves,1
+2025-06-24,Resto Melati,Tomato,1.69
+2025-06-25,Kios Dahlia,Chicken thigh,4.31
+2025-06-25,Kios Dahlia,Chili,0.46
+2025-06-25,Kios Dahlia,Cooking oil,2.32
+2025-06-25,Kios Dahlia,Flour,1.18
+2025-06-25,Kios Dahlia,Fresh noodles,13
+2025-06-25,Kios Dahlia,Garlic,0.4
+2025-06-25,Kios Dahlia,Lettuce,0.43
+2025-06-25,Kios Dahlia,Lunch box,64
+2025-06-25,Kios Dahlia,Meatballs,66
+2025-06-25,Kios Dahlia,Plastic cup,23
+2025-06-25,Kios Dahlia,Rice,7.42
+2025-06-25,Kios Dahlia,Soy sauce,0.55
+2025-06-25,Kios Dahlia,Sugar,1.17
+2025-06-25,Kios Dahlia,Tea leaves,2
+2025-06-25,Kios Dahlia,Tomato,0.87
+2025-06-25,Resto Melati,Beef slices,2.07
+2025-06-25,Resto Melati,Chicken thigh,7.29
+2025-06-25,Resto Melati,Chili,0.56
+2025-06-25,Resto Melati,Coffee beans,0.43
+2025-06-25,Resto Melati,Cooking oil,3.36
+2025-06-25,Resto Melati,Flour,2.17
+2025-06-25,Resto Melati,Fresh noodles,31
+2025-06-25,Resto Melati,Garlic,0.71
+2025-06-25,Resto Melati,Lettuce,1.53
+2025-06-25,Resto Melati,Lunch box,43
+2025-06-25,Resto Melati,Milk,4.2
+2025-06-25,Resto Melati,Plastic cup,27
+2025-06-25,Resto Melati,Rice,11.03
+2025-06-25,Resto Melati,Soy sauce,0.71
+2025-06-25,Resto Melati,Sugar,1.9
+2025-06-25,Resto Melati,Tea leaves,2
+2025-06-25,Resto Melati,Tomato,1.75
+2025-06-26,Kios Dahlia,Chicken thigh,3.23
+2025-06-26,Kios Dahlia,Chili,0.48
+2025-06-26,Kios Dahlia,Cooking oil,2.16
+2025-06-26,Kios Dahlia,Flour,0.86
+2025-06-26,Kios Dahlia,Fresh noodles,16
+2025-06-26,Kios Dahlia,Garlic,0.44
+2025-06-26,Kios Dahlia,Lettuce,0.52
+2025-06-26,Kios Dahlia,Lunch box,75
+2025-06-26,Kios Dahlia,Meatballs,73
+2025-06-26,Kios Dahlia,Plastic cup,29
+2025-06-26,Kios Dahlia,Rice,8.73
+2025-06-26,Kios Dahlia,Soy sauce,0.25
+2025-06-26,Kios Dahlia,Sugar,1.47
+2025-06-26,Kios Dahlia,Tea leaves,2
+2025-06-26,Kios Dahlia,Tomato,0.69
+2025-06-26,Resto Melati,Beef slices,3.06
+2025-06-26,Resto Melati,Chicken thigh,8.96
+2025-06-26,Resto Melati,Chili,0.43
+2025-06-26,Resto Melati,Coffee beans,0.49
+2025-06-26,Resto Melati,Cooking oil,3.44
+2025-06-26,Resto Melati,Flour,1.59
+2025-06-26,Resto Melati,Fresh noodles,22
+2025-06-26,Resto Melati,Garlic,0.61
+2025-06-26,Resto Melati,Lettuce,1.33
+2025-06-26,Resto Melati,Lunch box,38
+2025-06-26,Resto Melati,Milk,4.5
+2025-06-26,Resto Melati,Plastic cup,27
+2025-06-26,Resto Melati,Rice,12.59
+2025-06-26,Resto Melati,Soy sauce,0.65
+2025-06-26,Resto Melati,Sugar,2.33
+2025-06-26,Resto Melati,Tea leaves,2
+2025-06-26,Resto Melati,Tomato,1.14
+2025-06-27,Kios Dahlia,Chicken thigh,4.08
+2025-06-27,Kios Dahlia,Chili,0.47
+2025-06-27,Kios Dahlia,Cooking oil,1.67
+2025-06-27,Kios Dahlia,Flour,1.11
+2025-06-27,Kios Dahlia,Fresh noodles,13
+2025-06-27,Kios Dahlia,Garlic,0.41
+2025-06-27,Kios Dahlia,Lettuce,0.46
+2025-06-27,Kios Dahlia,Lunch box,61
+2025-06-27,Kios Dahlia,Meatballs,90
+2025-06-27,Kios Dahlia,Plastic cup,19
+2025-06-27,Kios Dahlia,Rice,9.58
+2025-06-27,Kios Dahlia,Soy sauce,0.61
+2025-06-27,Kios Dahlia,Sugar,0.92
+2025-06-27,Kios Dahlia,Tea leaves,2
+2025-06-27,Kios Dahlia,Tomato,0.59
+2025-06-27,Resto Melati,Beef slices,3.91
+2025-06-27,Resto Melati,Chicken thigh,6.25
+2025-06-27,Resto Melati,Chili,0.47
+2025-06-27,Resto Melati,Coffee beans,0.52
+2025-06-27,Resto Melati,Cooking oil,3.28
+2025-06-27,Resto Melati,Flour,2.02
+2025-06-27,Resto Melati,Fresh noodles,29
+2025-06-27,Resto Melati,Garlic,0.67
+2025-06-27,Resto Melati,Lettuce,1.54
+2025-06-27,Resto Melati,Lunch box,48
+2025-06-27,Resto Melati,Milk,3.72
+2025-06-27,Resto Melati,Plastic cup,30
+2025-06-27,Resto Melati,Rice,9.47
+2025-06-27,Resto Melati,Soy sauce,0.88
+2025-06-27,Resto Melati,Sugar,2.24
+2025-06-27,Resto Melati,Tea leaves,2
+2025-06-27,Resto Melati,Tomato,2.16

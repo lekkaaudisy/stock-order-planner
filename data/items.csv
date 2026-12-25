@@ -1,0 +1,19 @@
+item,group,unit,pack_size,price,shelf_life_days
+Chicken thigh,Meat & frozen,kg,1,42000,4
+Beef slices,Meat & frozen,kg,1,118000,4
+Meatballs,Meat & frozen,pcs,25,1600,10
+Fresh noodles,Meat & frozen,portion,10,3200,5
+Lettuce,Vegetables,kg,0.5,31000,4
+Tomato,Vegetables,kg,0.5,15000,6
+Chili,Vegetables,kg,0.25,64000,6
+Garlic,Vegetables,kg,0.5,40000,14
+Rice,Dry goods,kg,10,14500,180
+Cooking oil,Dry goods,litre,5,19000,180
+Flour,Dry goods,kg,5,12000,120
+Soy sauce,Dry goods,litre,1,27000,180
+Milk,Drinks,litre,6,18500,12
+Coffee beans,Drinks,kg,1,210000,60
+Tea leaves,Drinks,pack,5,9000,180
+Sugar,Drinks,kg,5,17500,180
+Lunch box,Packaging,pcs,50,1100,720
+Plastic cup,Packaging,pcs,50,650,720
